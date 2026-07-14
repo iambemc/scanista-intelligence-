@@ -1,0 +1,1884 @@
+Make this into a landing page : <!DOCTYPE html>
+
+<html lang="en" class="scroll-smooth">    
+<head>    
+    <meta charset="UTF-8">    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">    
+    <title>Scanista™ | The AI Operating System for Business™</title>    <!-- Technical SEO, GEO, & AEO Search Engine Meta Tags -->    
+<meta name="description" content="Scanista is the AI Operating System for Business™. We organize your scattered company knowledge, documents, and workflows first so AI tools actually work. Save 15+ hours weekly.">    
+<meta name="robots" content="index, follow">    
+<link rel="canonical" href="https://scanista.com">    
+    
+<!-- Open Graph Metadata (Facebook & LinkedIn Optimization) -->    
+<meta property="og:type" content="website">    
+<meta property="og:title" content="Scanista™ | The AI Operating System for Business™">    
+<meta property="og:description" content="Stop training prompts. Organize your enterprise memory. Scanista structures your files so ChatGPT, Claude, and Gemini actually work for your business.">    
+<meta property="og:image" content="1000023086.png">    
+<meta property="og:url" content="https://scanista.com">    
+    
+<!-- Twitter Card Optimization -->    
+<meta name="twitter:card" content="summary_large_image">    
+<meta name="twitter:title" content="Scanista™ | Solve. Streamline.">    
+<meta name="twitter:description" content="Organize first. Automate second. Transform scattered business documents into a secure, custom-tailored Personalized Intelligence Blueprint™.">    
+<meta name="twitter:image" content="1000023086.png">    
+
+<!-- Premium Google Fonts: Plus Jakarta Sans for UI, Playfair Display for editorial authority, JetBrains Mono for system metrics -->    
+<link rel="preconnect" href="https://fonts.googleapis.com">    
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>    
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">    
+    
+<!-- Tailwind CSS Engine -->    
+<script src="https://cdn.tailwindcss.com"></script>    
+<!-- Lucide Vector Icon Suite -->    
+<script src="https://unpkg.com/lucide@latest"></script>    
+    
+<script>    
+    tailwind.config = {    
+        theme: {    
+            extend: {    
+                fontFamily: {    
+                    sans: ['"Plus Jakarta Sans"', 'sans-serif'],    
+                    serif: ['"Playfair Display"', 'serif'],    
+                    mono: ['"JetBrains Mono"', 'monospace']    
+                },    
+                colors: {    
+                    skyBrand: {    
+                        50: '#f8fafc',    
+                        100: '#f0f9ff',    
+                        200: '#e0f2fe',    
+                        300: '#bae6fd',    
+                        400: '#7dd3fc',    
+                        500: '#0ea5e9',    
+                        600: '#0284c7',    
+                        700: '#0369a1',    
+                        950: '#0c4a6e',    
+                    },    
+                    slateBrand: {    
+                        50: '#f8fafc',    
+                        100: '#f1f5f9',    
+                        200: '#e2e8f0',    
+                        300: '#cbd5e1',    
+                        400: '#94a3b8',    
+                        500: '#64748b',    
+                        600: '#475569',    
+                        700: '#334155',    
+                        800: '#1e293b',    
+                        900: '#0f172a',    
+                        950: '#020617',    
+                    }    
+                },    
+                boxShadow: {    
+                    'premium': '0 8px 30px -4px rgba(15, 23, 42, 0.03), 0 1px 2px rgba(15, 23, 42, 0.01)',    
+                    'premium-hover': '0 20px 40px -8px rgba(15, 23, 42, 0.06), 0 1px 4px rgba(15, 23, 42, 0.02)',    
+                    'glass': '0 8px 32px 0 rgba(15, 23, 42, 0.02)',    
+                }    
+            }    
+        }    
+    }    
+</script>    
+    
+<style>    
+    .glass-nav {    
+        background: rgba(255, 255, 255, 0.85);    
+        backdrop-filter: blur(20px);    
+        -webkit-backdrop-filter: blur(20px);    
+        border-bottom: 1px solid rgba(241, 245, 249, 0.7);    
+    }    
+    .glass-card {    
+        background: rgba(255, 255, 255, 0.75);    
+        backdrop-filter: blur(12px);    
+        -webkit-backdrop-filter: blur(12px);    
+        border: 1px solid rgba(241, 245, 249, 0.9);    
+    }    
+    .page-view {    
+        transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1), transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);    
+    }    
+    /* Range slider styling */    
+    input[type="range"] {    
+        -webkit-appearance: none;    
+        appearance: none;    
+        background: #e2e8f0;    
+        height: 4px;    
+        border-radius: 999px;    
+        outline: none;    
+    }    
+    input[type="range"]::-webkit-slider-thumb {    
+        -webkit-appearance: none;    
+        appearance: none;    
+        width: 18px;    
+        height: 18px;    
+        border-radius: 50%;    
+        background: #0ea5e9;    
+        cursor: pointer;    
+        box-shadow: 0 4px 12px rgba(14, 165, 233, 0.25);    
+        transition: transform 0.1s ease;    
+    }    
+    input[type="range"]::-webkit-slider-thumb:hover {    
+        transform: scale(1.15);    
+    }    
+    .hide-scrollbar::-webkit-scrollbar {    
+        display: none;    
+    }    
+    .hide-scrollbar {    
+        -ms-overflow-style: none;    
+        scrollbar-width: none;    
+    }    
+</style>
+
+</head>    
+<body class="font-sans antialiased bg-[#fafbfa] text-slateBrand-900 overflow-x-hidden min-h-screen flex flex-col selection:bg-skyBrand-200 selection:text-slateBrand-950">    <!-- Structured Data Schema Markup (Enterprise Verification for AI Crawlers/GEO/AEO) -->    
+<script type="application/ld+json">    
+{    
+  "@context": "https://schema.org",    
+  "@type": "Organization",    
+  "name": "Scanista",    
+  "alternateName": "Scanista™",    
+  "url": "https://scanista.com",    
+  "logo": "https://scanista.com/logo.png",    
+  "slogan": "Solve. Streamline.",    
+  "description": "Scanista is the AI Operating System for Business™. We organize your unstructured company records and workflows so modern AI actually works for you.",    
+  "knowsAbout": ["AI Integration", "Corporate Knowledge Management", "Workflow Automation", "SOP Development", "Generative Engine Optimization"],    
+  "contactPoint": {    
+    "@type": "ContactPoint",    
+    "telephone": "+1-800-SCANISTA",    
+    "contactType": "customer service",    
+    "email": "hello@scanista.com"    
+  }    
+}    
+</script>    
+
+<!-- Header Navigation -->    
+<nav class="fixed top-0 left-0 right-0 z-50 glass-nav shadow-sm transition-all duration-300" aria-label="Main Navigation">    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">    
+            
+        <!-- Brand Logo Frame -->    
+        <a href="#home" class="flex items-center gap-3.5 group" aria-label="Scanista Home">    
+            <div class="relative w-10 h-8 flex items-center justify-center shrink-0">    
+                <svg viewBox="0 0 64 48" class="w-full h-full text-slateBrand-950 transition-transform group-hover:scale-105" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">    
+                    <path d="M18 40C12 40 8 36 8 30C8 24.5 12.5 21 17.5 21C18.5 14.5 24 10 31 10C39 10 45.5 16 46 23.5C51 23.5 56 27.5 56 33C56 38.5 51.5 40 47.5 40H18Z" />    
+                </svg>    
+            </div>    
+            <div class="flex flex-col">    
+                <span class="text-xl font-black tracking-tight text-slateBrand-950 leading-none">Scanista</span>    
+                <span class="text-[8px] uppercase tracking-[0.25em] font-extrabold text-skyBrand-600 mt-1">Solve. Streamline.</span>    
+            </div>    
+        </a>    
+
+        <!-- Desktop Primary Menu -->    
+        <div class="hidden lg:flex items-center gap-6 font-bold text-[11px] uppercase tracking-wider text-slateBrand-500">    
+            <a href="#home" class="nav-link px-1 py-1 hover:text-slateBrand-950 transition-all">Home</a>    
+            <a href="#intelligence" class="nav-link px-1 py-1 hover:text-slateBrand-950 transition-all">Intelligence Blueprint™</a>    
+            <a href="#automation" class="nav-link px-1 py-1 hover:text-slateBrand-950 transition-all">AI Automation</a>    
+            <a href="#qr" class="nav-link px-1 py-1 hover:text-slateBrand-950 transition-all">Scanista QR™</a>    
+            <a href="#marketing" class="nav-link px-1 py-1 hover:text-slateBrand-950 transition-all">Digital Marketing</a>    
+            <a href="#industries" class="nav-link px-1 py-1 hover:text-slateBrand-950 transition-all">Industries</a>    
+            <a href="#resources" class="nav-link px-1 py-1 hover:text-slateBrand-950 transition-all">Resources</a>    
+            <a href="#about" class="nav-link px-1 py-1 hover:text-slateBrand-950 transition-all">About</a>    
+            <span class="h-4 w-px bg-slate-200"></span>    
+            <!-- SaaS Workspace Interface Route -->    
+            <a href="#portal" class="nav-link px-3 py-2 bg-slateBrand-900 text-white hover:bg-slateBrand-800 rounded-xl transition-all flex items-center gap-1.5"><i data-lucide="layout-dashboard" class="w-3.5 h-3.5 text-skyBrand-400"></i> Client Portal</a>    
+        </div>    
+
+        <!-- Conversion Action CTA -->    
+        <div class="flex items-center gap-4">    
+            <a href="#intelligence" class="hidden xl:inline-flex bg-skyBrand-600 hover:bg-skyBrand-700 text-white text-[11px] font-bold uppercase tracking-widest px-5 py-3.5 rounded-xl shadow-premium hover:shadow-premium-hover hover:-translate-y-0.5 transition-all duration-200">    
+                Build My Blueprint    
+            </a>    
+            <!-- Mobile Navigation Toggle -->    
+            <button onclick="toggleMobileMenu()" class="p-2 lg:hidden hover:bg-slate-100 rounded-xl transition-all" aria-label="Toggle Menu">    
+                <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>    
+            </button>    
+        </div>    
+    </div>    
+
+    <!-- Mobile Off-Canvas Drawer Menu -->    
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200/50 bg-white/95 backdrop-blur-xl px-6 py-6 space-y-3 font-bold text-xs uppercase tracking-wider text-slateBrand-600">    
+        <a href="#home" onclick="toggleMobileMenu()" class="block py-1.5 hover:text-slateBrand-950">Home</a>    
+        <a href="#intelligence" onclick="toggleMobileMenu()" class="block py-1.5 hover:text-slateBrand-950">Scanista Intelligence™</a>    
+        <a href="#automation" onclick="toggleMobileMenu()" class="block py-1.5 hover:text-slateBrand-950">AI Automation</a>    
+        <a href="#qr" onclick="toggleMobileMenu()" class="block py-1.5 hover:text-slateBrand-950">Scanista QR™</a>    
+        <a href="#marketing" onclick="toggleMobileMenu()" class="block py-1.5 hover:text-slateBrand-950">Digital Marketing</a>    
+        <a href="#industries" onclick="toggleMobileMenu()" class="block py-1.5 hover:text-slateBrand-950">Industries served</a>    
+        <a href="#resources" onclick="toggleMobileMenu()" class="block py-1.5 hover:text-slateBrand-950">Resources library</a>    
+        <a href="#about" onclick="toggleMobileMenu()" class="block py-1.5 hover:text-slateBrand-950">About</a>    
+        <hr class="border-slate-100">    
+        <a href="#portal" onclick="toggleMobileMenu()" class="block py-2 text-slateBrand-900 flex items-center gap-2"><i data-lucide="layout-dashboard" class="w-4 h-4"></i> Client Portal Dashboard</a>    
+        <a href="#intelligence" onclick="toggleMobileMenu()" class="block text-center bg-skyBrand-600 hover:bg-skyBrand-700 text-white py-3.5 rounded-xl mt-4 font-bold tracking-widest uppercase">Build My Blueprint</a>    
+    </div>    
+</nav>    
+
+<!-- Main Views Area -->    
+<main class="flex-grow pt-20">    
+
+    <!-- ================= VIEW: HOME ================= -->    
+    <div id="view-home" class="page-view opacity-0 translate-y-4 duration-500">    
+        <!-- Hero Layout utilising physical natural cloud background (1000023086.png) -->    
+        <section class="relative min-h-[92vh] flex items-center justify-center overflow-hidden py-16 sm:py-24">    
+            <div class="absolute inset-0 z-0">    
+                <img src="1000023086.png" alt="Scanista Cloud background" class="w-full h-full object-cover object-center scale-105 filter brightness-[0.99] contrast-[1.01]" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1513002749550-c59d786b8e6c?auto=format&fit=crop&q=80&w=2000'; this.className='w-full h-full object-cover opacity-80';">    
+                <!-- Premium structural gradient overlay -->    
+                <div class="absolute inset-0 bg-gradient-to-b from-[#fafbfa]/20 via-[#fafbfa]/50 to-[#fafbfa]"></div>    
+            </div>    
+
+            <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-10">    
+                <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/95 border border-skyBrand-100 shadow-premium">    
+                    <span class="flex h-2 w-2 relative">    
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-skyBrand-400 opacity-75"></span>    
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-skyBrand-500"></span>    
+                    </span>    
+                    <span class="text-[10px] font-extrabold tracking-widest uppercase text-skyBrand-700">The AI Operating System for Business™</span>    
+                </div>    
+
+                <div class="space-y-4">    
+                    <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-slateBrand-950 leading-[1.1]">    
+                        Stop training prompts.<br class="hidden sm:inline"> Organize your enterprise memory.    
+                    </h1>    
+                    <p class="text-lg sm:text-2xl text-slateBrand-800 font-light max-w-3xl mx-auto leading-relaxed">    
+                        Transform scattered spreadsheets, PDFs, and team guidelines into organized business intelligence.    
+                    </p>    
+                </div>    
+
+                <!-- THE 30-SECOND CLARITY MATRIX (Answers the 4 Core Questions Immediately) -->    
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto text-left" id="clarity-matrix">    
+                    <div class="p-5 bg-white/90 border border-slate-200/60 rounded-2xl shadow-premium space-y-1">    
+                        <span class="text-[9px] font-extrabold text-skyBrand-600 uppercase tracking-widest block">1. What is it?</span>    
+                        <h4 class="font-extrabold text-slateBrand-950 text-sm">Scanista Intelligence™</h4>    
+                        <p class="text-xs text-slate-500 leading-relaxed">We organize your scattered business knowledge so AI platforms like ChatGPT and Claude actually work the way you do.</p>    
+                    </div>    
+                    <div class="p-5 bg-white/90 border border-slate-200/60 rounded-2xl shadow-premium space-y-1">    
+                        <span class="text-[9px] font-extrabold text-skyBrand-600 uppercase tracking-widest block">2. Who is it for?</span>    
+                        <h4 class="font-extrabold text-slateBrand-950 text-sm">Founders & Teams</h4>    
+                        <p class="text-xs text-slate-500 leading-relaxed">Designed for consultants, engineers, business owners, and operators looking to scale up efficiency without tech confusion.</p>    
+                    </div>    
+                    <div class="p-5 bg-white/90 border border-slate-200/60 rounded-2xl shadow-premium space-y-1">    
+                        <span class="text-[9px] font-extrabold text-skyBrand-600 uppercase tracking-widest block">3. How does it help?</span>    
+                        <h4 class="font-extrabold text-slateBrand-950 text-sm">Save 15+ Hours/Week</h4>    
+                        <p class="text-xs text-slate-500 leading-relaxed">Eliminates robotic AI outputs, ensures absolute data security, and gives you a custom-tailored operational blueprint.</p>    
+                    </div>    
+                    <div class="p-5 bg-white/90 border border-slate-200/60 rounded-2xl shadow-premium space-y-1">    
+                        <span class="text-[9px] font-extrabold text-skyBrand-600 uppercase tracking-widest block">4. What is next?</span>    
+                        <h4 class="font-extrabold text-slateBrand-950 text-sm">Interactive Sandbox</h4>    
+                        <p class="text-xs text-slate-500 leading-relaxed">Use our 2-minute diagnostic tool below to view your recommendation instantly, or claim your complete blueprint.</p>    
+                    </div>    
+                </div>    
+
+                <!-- Direct Primary Actions -->    
+                <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4 max-w-md mx-auto">    
+                    <a href="#intelligence" class="w-full sm:w-auto px-8 py-4.5 bg-skyBrand-600 hover:bg-skyBrand-700 text-white font-extrabold rounded-2xl shadow-premium hover:shadow-premium-hover text-[11px] tracking-widest uppercase transition-all duration-300 text-center">    
+                        Build My Personalized Intelligence Blueprint™    
+                    </a>    
+                </div>    
+            </div>    
+        </section>    
+
+        <!-- Premium Trust Statistics Panel -->    
+        <section class="py-12 bg-slateBrand-950 text-white" aria-label="Company Statistics">    
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">    
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">    
+                    <div class="space-y-1">    
+                        <span class="text-3xl sm:text-4xl font-extrabold text-skyBrand-400">14,500+</span>    
+                        <span class="text-[10px] text-slate-400 uppercase tracking-widest block font-bold">Hours Reclaimed</span>    
+                    </div>    
+                    <div class="space-y-1">    
+                        <span class="text-3xl sm:text-4xl font-extrabold text-skyBrand-400">98%</span>    
+                        <span class="text-[10px] text-slate-400 uppercase tracking-widest block font-bold">Voice Brand Alignment</span>    
+                    </div>    
+                    <div class="space-y-1">    
+                        <span class="text-3xl sm:text-4xl font-extrabold text-skyBrand-400">Zero</span>    
+                        <span class="text-[10px] text-slate-400 uppercase tracking-widest block font-bold">Security Breaches</span>    
+                    </div>    
+                    <div class="space-y-1">    
+                        <span class="text-3xl sm:text-4xl font-extrabold text-skyBrand-400">100%</span>    
+                        <span class="text-[10px] text-slate-400 uppercase tracking-widest block font-bold">Custom Build Rate</span>    
+                    </div>    
+                </div>    
+            </div>    
+        </section>    
+
+        <!-- Real Business Case Studies & Proof -->    
+        <section class="py-24 bg-white" aria-label="Customer Success Case Studies">    
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">    
+                <div class="text-center space-y-3">    
+                    <span class="text-xs font-bold uppercase tracking-widest text-skyBrand-600 block">Proven Performance</span>    
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-slateBrand-950">Measurable Business Outcomes</h2>    
+                    <div class="h-1 w-12 bg-skyBrand-500 mx-auto rounded-full"></div>    
+                </div>    
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">    
+                    <!-- Case Study 1 -->    
+                    <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 space-y-6">    
+                        <div class="flex items-center justify-between">    
+                            <span class="text-[10px] font-bold text-skyBrand-600 uppercase tracking-wider">CONSULTING SECTOR</span>    
+                            <span class="text-xs font-semibold text-emerald-600 flex items-center gap-1"><i data-lucide="trending-up" class="w-4 h-4"></i> Saved 18 Hours/Week</span>    
+                        </div>    
+                        <h3 class="text-2xl font-extrabold text-slateBrand-950">"How an 8-Partner Consulting Firm Reclaimed 18 Hours Weekly Per Consultant"</h3>    
+                        <p class="text-sm text-slate-600 leading-relaxed">    
+                            The firm struggled with writing lengthy custom client briefs. Consultants wasted hours editing generic AI summaries. We organized their research library into a structured **Scanista Workspace**, allowing them to auto-draft compliant documents in minutes.    
+                        </p>    
+                        <div class="border-t border-slate-200 pt-4 flex items-center gap-4">    
+                            <div class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center font-bold text-xs text-slate-700">MD</div>    
+                            <div>    
+                                <h4 class="text-xs font-bold text-slateBrand-950">Marcus Davies</h4>    
+                                <span class="text-[10px] text-slate-400">Managing Partner, Davies Strategy Group</span>    
+                            </div>    
+                        </div>    
+                    </div>    
+
+                    <!-- Case Study 2 -->    
+                    <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 space-y-6">    
+                        <div class="flex items-center justify-between">    
+                            <span class="text-[10px] font-bold text-skyBrand-600 uppercase tracking-wider">LOCAL COMMERCE</span>    
+                            <span class="text-xs font-semibold text-emerald-600 flex items-center gap-1"><i data-lucide="trending-up" class="w-4 h-4"></i> +214% Google Reviews</span>    
+                        </div>    
+                        <h3 class="text-2xl font-extrabold text-slateBrand-950">"How a Local Restaurant Chain Grew Customer Reviews in Days"</h3>    
+                        <p class="text-sm text-slate-600 leading-relaxed">    
+                            Prior to Scanista QR™, getting customers to rate tables took manual prompts and paper flyers. We deployed dynamic QR signs directly to dining tables, resulting in instant mobile redirects to five-star review screens.    
+                        </p>    
+                        <div class="border-t border-slate-200 pt-4 flex items-center gap-4">    
+                            <div class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center font-bold text-xs text-slate-700">SL</div>    
+                            <div>    
+                                <h4 class="text-xs font-bold text-slateBrand-950">Sofia Lopez</h4>    
+                                <span class="text-[10px] text-slate-400">Owner, Lopez Dining Group</span>    
+                            </div>    
+                        </div>    
+                    </div>    
+                </div>    
+            </div>    
+        </section>    
+
+        <!-- Operational Flow Visualizer Section -->    
+        <section class="py-24 bg-[#f8fafc] border-t border-slate-100">    
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">    
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">    
+                        
+                    <div class="lg:col-span-5 space-y-6">    
+                        <span class="text-xs font-bold uppercase tracking-widest text-skyBrand-600 block">The Standard AI Dilemma</span>    
+                        <h2 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-slateBrand-950 leading-tight">    
+                            Clean systems beat complex prompts every time.    
+                        </h2>    
+                        <p class="text-slateBrand-600 leading-relaxed text-sm sm:text-base">    
+                            Most business owners try to fix AI outputs by writing longer, more confusing prompts. That is the wrong approach. AI performs best when it is fed clean, organized business knowledge.    
+                        </p>    
+                        <p class="text-slateBrand-600 leading-relaxed text-sm">    
+                            We structure your existing operations, target audience parameters, and company voice into a single blueprint. The result? AI outputs that immediately match your expectations—without the trial and error.    
+                        </p>    
+                    </div>    
+
+                    <!-- Before & After Comparison Board -->    
+                    <div class="lg:col-span-7 bg-white p-6 sm:p-8 rounded-3xl border border-slate-200/60 shadow-premium space-y-6">    
+                        <div class="flex items-center justify-between">    
+                            <span class="text-[10px] font-bold tracking-widest text-slateBrand-400 uppercase">Interactive System Comparison</span>    
+                            <div class="flex gap-2">    
+                                <button onclick="toggleVisualComp('before')" id="comp-btn-before" class="px-4 py-1.5 rounded-xl text-xs font-bold bg-slateBrand-200 text-slateBrand-700 transition-all">Trial-and-Error (Before)</button>    
+                                <button onclick="toggleVisualComp('after')" id="comp-btn-after" class="px-4 py-1.5 rounded-xl text-xs font-bold bg-skyBrand-600 text-white shadow-md transition-all">Scanista Framework (After)</button>    
+                            </div>    
+                        </div>    
+
+                        <div class="relative min-h-[260px]">    
+                            <!-- Chaos flow -->    
+                            <div id="comp-panel-before" class="hidden absolute inset-0 space-y-4">    
+                                <div class="flex items-start gap-3 p-4 bg-red-50/50 border border-red-100 rounded-2xl text-red-900 text-xs">    
+                                    <i data-lucide="alert-triangle" class="w-4 h-4 mt-0.5 shrink-0"></i>    
+                                    <p><strong>The Chaos Cycle:</strong> Copying, pasting, and correcting generic, robotic responses. Your staff wastes valuable time fixing errors.</p>    
+                                </div>    
+                                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-100 text-xs text-slate-500 space-y-2">    
+                                    <div class="flex justify-between font-bold text-slateBrand-700">    
+                                        <span>Wasted Hours Per Employee / Week</span>    
+                                        <span class="text-red-500">12+ Hours</span>    
+                                    </div>    
+                                    <div class="h-1.5 w-full bg-slate-100 rounded-full overflow-hidden">    
+                                        <div class="h-full bg-red-400" style="width: 75%"></div>    
+                                    </div>    
+                                </div>    
+                            </div>    
+
+                            <!-- Organized flow -->    
+                            <div id="comp-panel-after" class="absolute inset-0 space-y-4">    
+                                <div class="flex items-start gap-3 p-4 bg-emerald-50/50 border border-emerald-100 rounded-2xl text-emerald-900 text-xs">    
+                                    <i data-lucide="shield-check" class="w-4 h-4 mt-0.5 shrink-0"></i>    
+                                    <p><strong>The Scanista Standard:</strong> Your corporate files are mapped. AI delivers on-brand, high-quality, usable draft responses the first time.</p>    
+                                </div>    
+                                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-100 text-xs text-slate-500 space-y-2">    
+                                    <div class="flex justify-between font-bold text-slateBrand-700">    
+                                        <span>Daily Correction Time</span>    
+                                        <span class="text-emerald-600">Reduced by 85%</span>    
+                                    </div>    
+                                    <div class="h-1.5 w-full bg-slate-100 rounded-full overflow-hidden">    
+                                        <div class="h-full bg-emerald-500" style="width: 15%"></div>    
+                                    </div>    
+                                </div>    
+                            </div>    
+                        </div>    
+                    </div>    
+
+                </div>    
+            </div>    
+        </section>    
+
+        <!-- Ecosystem Offerings -->    
+        <section class="py-24 bg-white border-t border-slate-100">    
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">    
+                <div class="text-center space-y-3">    
+                    <span class="text-xs font-bold uppercase tracking-widest text-skyBrand-600 block">The Capabilities Suite</span>    
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-slateBrand-950">Structural Ecosystem</h2>    
+                    <p class="text-slateBrand-500 max-w-xl mx-auto text-sm">    
+                        Scalable operational pillars designed to grow alongside your business.    
+                    </p>    
+                </div>    
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">    
+                        
+                    <!-- Core Card 1 -->    
+                    <div class="bg-white p-8 rounded-3xl border border-slate-200/60 shadow-premium hover:shadow-premium-hover hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">    
+                        <div class="space-y-4">    
+                            <div class="w-12 h-12 rounded-2xl bg-skyBrand-50 text-skyBrand-600 flex items-center justify-center">    
+                                <i data-lucide="brain-circuit" class="w-6 h-6"></i>    
+                            </div>    
+                            <h3 class="text-xl font-bold text-slateBrand-950">🧠 Scanista Intelligence™</h3>    
+                            <p class="text-[10px] font-extrabold uppercase tracking-widest text-slate-400">Flagship Consulting Product</p>    
+                            <p class="text-xs text-slate-600 leading-relaxed">    
+                                A customized intelligence blueprint designed around your goals, raw context knowledge, and operational workflow.    
+                            </p>    
+                        </div>    
+                        <a href="#intelligence" class="mt-8 text-xs font-extrabold uppercase tracking-widest text-skyBrand-600 group-hover:text-skyBrand-700 inline-flex items-center gap-2">    
+                            Learn More <i data-lucide="arrow-right" class="w-4 h-4"></i>    
+                        </a>    
+                    </div>    
+
+                    <!-- Core Card 2 -->    
+                    <div class="bg-white p-8 rounded-3xl border border-slate-200/60 shadow-premium hover:shadow-premium-hover hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">    
+                        <div class="space-y-4">    
+                            <div class="w-12 h-12 rounded-2xl bg-skyBrand-50 text-skyBrand-600 flex items-center justify-center">    
+                                <i data-lucide="cpu" class="w-6 h-6"></i>    
+                            </div>    
+                            <h3 class="text-xl font-bold text-slateBrand-950">🤖 AI Automation</h3>    
+                            <p class="text-[10px] font-extrabold uppercase tracking-widest text-slate-400">Task Reclaiming</p>    
+                            <p class="text-xs text-slate-600 leading-relaxed">    
+                                Automate operational sequences, build interactive standard operating manuals, and deploy secure server bridges.    
+                            </p>    
+                        </div>    
+                        <a href="#automation" class="mt-8 text-xs font-extrabold uppercase tracking-widest text-skyBrand-600 group-hover:text-skyBrand-700 inline-flex items-center gap-2">    
+                            Learn More <i data-lucide="arrow-right" class="w-4 h-4"></i>    
+                        </a>    
+                    </div>    
+
+                    <!-- Core Card 3 -->    
+                    <div class="bg-white p-8 rounded-3xl border border-slate-200/60 shadow-premium hover:shadow-premium-hover hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">    
+                        <div class="space-y-4">    
+                            <div class="w-12 h-12 rounded-2xl bg-skyBrand-50 text-skyBrand-600 flex items-center justify-center">    
+                                <i data-lucide="qr-code" class="w-6 h-6"></i>    
+                            </div>    
+                            <h3 class="text-xl font-bold text-slateBrand-950">📍 Scanista QR™</h3>    
+                            <p class="text-[10px] font-extrabold uppercase tracking-widest text-slate-400">Offline-Digital Bridging</p>    
+                            <p class="text-xs text-slate-600 leading-relaxed">    
+                                Dynamic review systems, event check-in codes, restaurant dining menus, and offline coordinate analytics.    
+                            </p>    
+                        </div>    
+                        <a href="#qr" class="mt-8 text-xs font-extrabold uppercase tracking-widest text-skyBrand-600 group-hover:text-skyBrand-700 inline-flex items-center gap-2">    
+                            Learn More <i data-lucide="arrow-right" class="w-4 h-4"></i>    
+                        </a>    
+                    </div>    
+
+                </div>    
+            </div>    
+        </section>    
+    </div>    
+
+
+    <!-- ================= VIEW: SCANISTA INTELLIGENCE™ ================= -->    
+    <div id="view-intelligence" class="page-view hidden opacity-0 translate-y-4 duration-500 py-24">    
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">    
+                
+            <div class="text-center space-y-4">    
+                <span class="px-3 py-1.5 bg-skyBrand-100 text-skyBrand-900 rounded-full text-xs font-bold uppercase tracking-widest">Our Flagship Consulting Product</span>    
+                <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-slateBrand-950">Scanista Intelligence™</h1>    
+                <p class="text-xl text-slateBrand-600 font-serif italic">Your Personalized Intelligence Blueprint™</p>    
+                <div class="h-1 w-20 bg-skyBrand-500 mx-auto rounded-full"></div>    
+            </div>    
+
+            <!-- Product features review -->    
+            <div class="bg-white p-8 sm:p-12 rounded-3xl border border-slate-200/50 shadow-premium space-y-8">    
+                <p class="text-slateBrand-700 text-lg leading-relaxed text-center">    
+                    This is a premium consulting service that transforms your unique team knowledge, documents, and workflows into a custom-designed operational guide that works flawlessly across Claude, ChatGPT, and Gemini.    
+                </p>    
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">    
+                    <div class="flex items-start gap-3.5">    
+                        <div class="p-2 rounded-xl bg-skyBrand-50 text-skyBrand-600"><i data-lucide="clipboard" class="w-5 h-5"></i></div>    
+                        <div>    
+                            <h4 class="font-bold text-slateBrand-900 text-sm">Personalized Discovery Questionnaire</h4>    
+                            <p class="text-xs text-slate-500">We analyze your daily tasks, bottlenecks, and core files.</p>    
+                        </div>    
+                    </div>    
+                    <div class="flex items-start gap-3.5">    
+                        <div class="p-2 rounded-xl bg-skyBrand-50 text-skyBrand-600"><i data-lucide="map" class="w-5 h-5"></i></div>    
+                        <div>    
+                            <h4 class="font-bold text-slateBrand-900 text-sm">Personalized Intelligence Blueprint™</h4>    
+                            <p class="text-xs text-slate-500">Your core operational manual, designed specifically for your voice.</p>    
+                        </div>    
+                    </div>    
+                    <div class="flex items-start gap-3.5">    
+                        <div class="p-2 rounded-xl bg-skyBrand-50 text-skyBrand-600"><i data-lucide="cpu" class="w-5 h-5"></i></div>    
+                        <div>    
+                            <h4 class="font-bold text-slateBrand-900 text-sm">Platform Recommendations</h4>    
+                            <p class="text-xs text-slate-500">Discover which platform perfectly matches your business needs.</p>    
+                        </div>    
+                    </div>    
+                    <div class="flex items-start gap-3.5">    
+                        <div class="p-2 rounded-xl bg-skyBrand-50 text-skyBrand-600"><i data-lucide="terminal" class="w-5 h-5"></i></div>    
+                        <div>    
+                            <h4 class="font-bold text-slateBrand-900 text-sm">Custom Prompt Guidelines</h4>    
+                            <p class="text-xs text-slate-500">On-brand prompt blueprints that eliminate robotic and clinical AI copy.</p>    
+                        </div>    
+                    </div>    
+                </div>    
+            </div>    
+
+            <!-- DIAGNOSTIC WIDGET (REBUILT FOR 5-YEAR ENTERPRISE SCALE) -->    
+            <div class="bg-white p-6 sm:p-10 rounded-3xl border border-slate-200 shadow-premium space-y-8 relative overflow-hidden" id="diagnostic-engine-card">    
+                <div class="absolute top-0 left-0 right-0 h-1 bg-slate-100">    
+                    <div id="diag-progress" class="h-full bg-skyBrand-600 transition-all duration-300" style="width: 33%"></div>    
+                </div>    
+
+                <!-- Step 1 -->    
+                <div id="diag-step-1" class="space-y-6">    
+                    <div class="flex justify-between items-center text-xs font-bold text-slateBrand-400">    
+                        <span>INTELLIGENCE DIAGNOSTICS</span>    
+                        <span>STEP 1 OF 3</span>    
+                    </div>    
+                    <h3 class="text-2xl font-extrabold text-slateBrand-950">What is your primary professional role?</h3>    
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">    
+                        <button onclick="diagNext(1, 'Founder / Executive Operator')" class="p-5 rounded-2xl border border-slate-200 hover:border-skyBrand-500 hover:bg-skyBrand-50/40 text-left transition-all font-semibold flex justify-between items-center group">    
+                            <span>Founder / Executive Operator</span>    
+                            <i data-lucide="arrow-right" class="w-4 h-4 text-slate-400 group-hover:text-skyBrand-600 transition-colors"></i>    
+                        </button>    
+                        <button onclick="diagNext(1, 'Professional Consultant')" class="p-5 rounded-2xl border border-slate-200 hover:border-skyBrand-500 hover:bg-skyBrand-50/40 text-left transition-all font-semibold flex justify-between items-center group">    
+                            <span>Professional Consultant</span>    
+                            <i data-lucide="arrow-right" class="w-4 h-4 text-slate-400 group-hover:text-skyBrand-600 transition-colors"></i>    
+                        </button>    
+                        <button onclick="diagNext(1, 'Software & Tech Architect')" class="p-5 rounded-2xl border border-slate-200 hover:border-skyBrand-500 hover:bg-skyBrand-50/40 text-left transition-all font-semibold flex justify-between items-center group">    
+                            <span>Software & Tech Architect</span>    
+                            <i data-lucide="arrow-right" class="w-4 h-4 text-slate-400 group-hover:text-skyBrand-600 transition-colors"></i>    
+                        </button>    
+                        <button onclick="diagNext(1, 'Healthcare & Medical Operations')" class="p-5 rounded-2xl border border-slate-200 hover:border-skyBrand-500 hover:bg-skyBrand-50/40 text-left transition-all font-semibold flex justify-between items-center group">    
+                            <span>Healthcare & Medical Operations</span>    
+                            <i data-lucide="arrow-right" class="w-4 h-4 text-slate-400 group-hover:text-skyBrand-600 transition-colors"></i>    
+                        </button>    
+                    </div>    
+                </div>    
+
+                <!-- Step 2 -->    
+                <div id="diag-step-2" class="hidden space-y-6">    
+                    <div class="flex justify-between items-center text-xs font-bold text-slateBrand-400">    
+                        <span>INTELLIGENCE DIAGNOSTICS</span>    
+                        <span>STEP 2 OF 3</span>    
+                    </div>    
+                    <h3 class="text-2xl font-extrabold text-slateBrand-950">What is your biggest daily bottleneck?</h3>    
+
+                    <div class="grid grid-cols-1 gap-3">    
+                        <button onclick="diagNext(2, 'Scattered Local Files & Manuals')" class="p-5 rounded-2xl border border-slate-200 hover:border-skyBrand-500 hover:bg-skyBrand-50/40 text-left transition-all font-semibold flex gap-4 items-center">    
+                            <i data-lucide="layers" class="w-5 h-5 text-skyBrand-600 shrink-0"></i>    
+                            <div>    
+                                <span class="text-slateBrand-900 text-sm block">Scattered Local Files & Manuals</span>    
+                                <span class="text-xs text-slate-400 font-normal">Our files and guidelines are disorganized across multiple team drives.</span>    
+                            </div>    
+                        </button>    
+                        <button onclick="diagNext(2, 'Clinical / Robotic AI Responses')" class="p-5 rounded-2xl border border-slate-200 hover:border-skyBrand-500 hover:bg-skyBrand-50/40 text-left transition-all font-semibold flex gap-4 items-center">    
+                            <i data-lucide="message-square" class="w-5 h-5 text-skyBrand-600 shrink-0"></i>    
+                            <div>    
+                                <span class="text-slateBrand-900 text-sm block">Clinical / Robotic AI Responses</span>    
+                                <span class="text-xs text-slate-400 font-normal">AI outputs sound overly robotic, requiring heavy editing before use.</span>    
+                            </div>    
+                        </button>    
+                        <button onclick="diagNext(2, 'Workflow Integration Fatigue')" class="p-5 rounded-2xl border border-slate-200 hover:border-skyBrand-500 hover:bg-skyBrand-50/40 text-left transition-all font-semibold flex gap-4 items-center">    
+                            <i data-lucide="link" class="w-5 h-5 text-skyBrand-600 shrink-0"></i>    
+                            <div>    
+                                <span class="text-slateBrand-900 text-sm block">Workflow Integration Fatigue</span>    
+                                <span class="text-xs text-slate-400 font-normal">Unsure of how to safely connect tools without risking private data leaks.</span>    
+                            </div>    
+                        </button>    
+                    </div>    
+                    <button onclick="diagBack(1)" class="text-xs font-bold text-slateBrand-500 flex items-center gap-1"><i data-lucide="arrow-left" class="w-4 h-4"></i> Back</button>    
+                </div>    
+
+                <!-- Step 3 -->    
+                <div id="diag-step-3" class="hidden space-y-6">    
+                    <div class="flex justify-between items-center text-xs font-bold text-slateBrand-400">    
+                        <span>INTELLIGENCE DIAGNOSTICS</span>    
+                        <span>STEP 3 OF 3</span>    
+                    </div>    
+                    <h3 class="text-2xl font-extrabold text-slateBrand-950">Which AI platform do you currently use?</h3>    
+
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">    
+                        <button onclick="diagNext(3, 'Claude')" class="p-4 rounded-xl border border-slate-200 hover:border-skyBrand-500 text-center font-bold hover:bg-skyBrand-50/40 transition-colors">Claude</button>    
+                        <button onclick="diagNext(3, 'ChatGPT')" class="p-4 rounded-xl border border-slate-200 hover:border-skyBrand-500 text-center font-bold hover:bg-skyBrand-50/40 transition-colors">ChatGPT</button>    
+                        <button onclick="diagNext(3, 'Gemini')" class="p-4 rounded-xl border border-slate-200 hover:border-skyBrand-500 text-center font-bold hover:bg-skyBrand-50/40 transition-colors">Gemini</button>    
+                        <button onclick="diagNext(3, 'NotebookLM')" class="p-4 rounded-xl border border-slate-200 hover:border-skyBrand-500 text-center font-bold hover:bg-skyBrand-50/40 transition-colors">NotebookLM</button>    
+                        <button onclick="diagNext(3, 'Copilot')" class="p-4 rounded-xl border border-slate-200 hover:border-skyBrand-500 text-center font-bold hover:bg-skyBrand-50/40 transition-colors">Copilot</button>    
+                        <button onclick="diagNext(3, 'Undecided')" class="p-4 rounded-xl border border-slate-200 hover:border-skyBrand-500 text-center font-bold text-xs hover:bg-skyBrand-50/40 transition-colors">Help Me Select</button>    
+                    </div>    
+                    <button onclick="diagBack(2)" class="text-xs font-bold text-slateBrand-500 flex items-center gap-1"><i data-lucide="arrow-left" class="w-4 h-4"></i> Back</button>    
+                </div>    
+
+                <!-- Output Summary -->    
+                <div id="diag-result" class="hidden space-y-6">    
+                    <div class="flex justify-between items-center text-xs font-bold text-emerald-600">    
+                        <span>RECOMMENDED BLUEPRINT SCHEMATIC</span>    
+                        <button onclick="resetDiag()" class="text-slateBrand-400 hover:text-slateBrand-900 transition-colors">Reset</button>    
+                    </div>    
+
+                    <div class="p-6 rounded-2xl bg-emerald-50/40 border border-emerald-100 text-sm leading-relaxed text-slateBrand-800">    
+                        Configured blueprint proposal outline completed for <strong id="diag-res-role">...</strong> addressing <strong id="diag-res-challenge">...</strong> inside the <strong id="diag-res-platform">...</strong> ecosystem.    
+                    </div>    
+
+                    <!-- Portable code context panel -->    
+                    <div class="space-y-2">    
+                        <div class="flex justify-between items-center">    
+                            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Custom Prompt Structure Preview</span>    
+                            <button onclick="copyDiagPrompt()" class="text-xs text-skyBrand-600 hover:text-skyBrand-700 font-bold flex items-center gap-1">    
+                                <i data-lucide="copy" class="w-3.5 h-3.5"></i> <span id="diag-copy-lbl">Copy Prompt</span>    
+                            </button>    
+                        </div>    
+                        <pre id="diag-code-output" class="bg-slate-900 text-slate-100 rounded-2xl p-5 text-xs font-mono overflow-x-auto max-h-[160px] hide-scrollbar leading-relaxed">
+
+PORTABLE CONTEXT SYSTEM PERSONA
+
+You are now configured as the system expert persona for a [Role].
+Unify outputs strictly under corporate guidelines.
+
+RULES
+
+1. Maintain tone parameters, skipping robotic intros or clinical fluff.
+
+
+2. Structure procedural results inside clean markdown frameworks.
+
+
+3. Align vector indexing parameters directly inside [Platform].</pre>
+</div>
+
+<div class="pt-6 border-t border-slate-100 text-center sm:text-right">    
+                     <a href="#intelligence" class="inline-block bg-slateBrand-900 hover:bg-slate-800 text-white font-bold px-8 py-3.5 rounded-xl text-xs uppercase tracking-widest shadow-md">    
+                         Build My Personalized Intelligence Blueprint™    
+                     </a>    
+                 </div>    
+             </div>    
+         </div>    
+
+     </div>    
+ </div>    
+
+
+ <!-- ================= VIEW: AI AUTOMATION ================= -->    
+ <div id="view-automation" class="page-view hidden opacity-0 translate-y-4 duration-500 py-24">    
+     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">    
+
+         <div class="text-center space-y-4">    
+             <span class="px-3 py-1.5 bg-skyBrand-100 text-skyBrand-900 rounded-full text-xs font-bold uppercase tracking-widest">Systems Optimization</span>    
+             <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-slateBrand-950">AI Automation</h1>    
+             <p class="text-xl text-slateBrand-600 font-serif italic">Operational Reclaim Through Systemized Actions</p>    
+             <div class="h-1 w-20 bg-skyBrand-500 mx-auto rounded-full"></div>    
+         </div>    
+
+         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">    
+             <div class="bg-white p-7 rounded-2xl border border-slate-200/60 shadow-premium space-y-2">    
+                 <div class="text-skyBrand-600"><i data-lucide="bot" class="w-6 h-6"></i></div>    
+                 <h4 class="font-bold text-slateBrand-950 text-base">Custom AI Assistants</h4>    
+                 <p class="text-xs text-slate-500 leading-relaxed">Secure internal workspace agents mapped strictly inside private vectors to assist with client proposals, queries, and report creations.</p>    
+             </div>    
+             <div class="bg-white p-7 rounded-2xl border border-slate-200/60 shadow-premium space-y-2">    
+                 <div class="text-skyBrand-600"><i data-lucide="refresh-cw" class="w-6 h-6"></i></div>    
+                 <h4 class="font-bold text-slateBrand-950 text-base">Workflow Automation</h4>    
+                 <p class="text-xs text-slate-500 leading-relaxed">Connecting CRM, email archives, spreadsheets, and database drives together smoothly to bypass manual transcription.</p>    
+             </div>    
+             <div class="bg-white p-7 rounded-2xl border border-slate-200/60 shadow-premium space-y-2">    
+                 <div class="text-skyBrand-600"><i data-lucide="database" class="w-6 h-6"></i></div>    
+                 <h4 class="font-bold text-slateBrand-950 text-base">Internal Knowledge Bases</h4>    
+                 <p class="text-xs text-slate-500 leading-relaxed">Cleaning, processing, and restructuring disorganized corporate manuals into highly retrievable vector engines.</p>    
+             </div>    
+             <div class="bg-white p-7 rounded-2xl border border-slate-200/60 shadow-premium space-y-2">    
+                 <div class="text-skyBrand-600"><i data-lucide="book-open" class="w-6 h-6"></i></div>    
+                 <h4 class="font-bold text-slateBrand-950 text-base">SOP Development</h4>    
+                 <p class="text-xs text-slate-500 leading-relaxed">Synthesizing raw operational sequences and instructions into beautifully structured, repeatable procedures for your production staff.</p>    
+             </div>    
+         </div>    
+
+         <!-- ROI SAVINGS CALCULATOR -->    
+         <div class="bg-gradient-to-br from-slateBrand-900 to-slateBrand-950 text-white p-8 sm:p-12 rounded-3xl shadow-xl space-y-8 relative overflow-hidden">    
+             <div class="absolute -right-12 -bottom-12 w-32 h-32 bg-skyBrand-500/10 rounded-full blur-2xl"></div>    
+
+             <div class="space-y-2">    
+                 <h3 class="text-2xl font-bold">Workflow ROI Calculator</h3>    
+                 <p class="text-xs text-slate-300">Adjust parameters dynamically to evaluate monthly operational hours and dollars reclaimed.</p>    
+             </div>    
+
+             <div class="space-y-6">    
+                 <!-- Slider 1 -->    
+                 <div class="space-y-2">    
+                     <div class="flex justify-between items-center text-xs">    
+                         <span class="font-bold text-slate-300 uppercase tracking-wider">Operational Team Size</span>    
+                         <span id="lbl-slide-team" class="font-extrabold text-skyBrand-400">5 Members</span>    
+                     </div>    
+                     <input id="slide-team-val" type="range" min="1" max="50" value="5" oninput="runCalculations()" class="w-full">    
+                 </div>    
+
+                 <!-- Slider 2 -->    
+                 <div class="space-y-2">    
+                     <div class="flex justify-between items-center text-xs">    
+                         <span class="font-bold text-slate-300 uppercase tracking-wider">Manual Labor Hours Per Employee / Week</span>    
+                         <span id="lbl-slide-hours" class="font-extrabold text-skyBrand-400">12 Hours</span>    
+                     </div>    
+                     <input id="slide-hours-val" type="range" min="1" max="40" value="12" oninput="runCalculations()" class="w-full">    
+                 </div>    
+
+                 <!-- Slider 3 -->    
+                 <div class="space-y-2">    
+                     <div class="flex justify-between items-center text-xs">    
+                         <span class="font-bold text-slate-300 uppercase tracking-wider">Blended Professional Hourly Rate</span>    
+                         <span id="lbl-slide-rate" class="font-extrabold text-skyBrand-400">$45 / hr</span>    
+                     </div>    
+                     <input id="slide-rate-val" type="range" min="15" max="250" value="45" oninput="runCalculations()" class="w-full">    
+                 </div>    
+             </div>    
+
+             <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 p-6 rounded-2xl bg-white/5 border border-white/10 items-center">    
+                 <div class="text-center space-y-1">    
+                     <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Annual Hours Reclaimed</span>    
+                     <span id="output-val-hours" class="text-4xl font-extrabold text-white">1,126 hrs</span>    
+                 </div>    
+                 <div class="text-center space-y-1">    
+                     <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Annual Dollar Value Captured</span>    
+                     <span id="output-val-dollars" class="text-4xl font-extrabold text-emerald-400">$50,661</span>    
+                 </div>    
+             </div>    
+
+             <div class="text-center">    
+                 <a href="#intelligence" class="inline-block bg-skyBrand-500 hover:bg-skyBrand-600 text-white font-bold px-8 py-4 rounded-xl text-xs uppercase tracking-widest shadow-md">    
+                     Build My Personalized Intelligence Blueprint™    
+                 </a>    
+             </div>    
+         </div>    
+
+     </div>    
+ </div>    
+
+
+ <!-- ================= VIEW: SCANISTA QR™ ================= -->    
+ <div id="view-qr" class="page-view hidden opacity-0 translate-y-4 duration-500 py-24">    
+     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">    
+
+         <div class="text-center space-y-4">    
+             <span class="px-3 py-1.5 bg-skyBrand-100 text-skyBrand-900 rounded-full text-xs font-bold uppercase tracking-widest">Physical Bridges</span>    
+             <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-slateBrand-950">Scanista QR™</h1>    
+             <p class="text-xl text-slateBrand-600 font-serif italic">Connect Your Physical & Digital Worlds</p>    
+             <div class="h-1 w-20 bg-skyBrand-500 mx-auto rounded-full"></div>    
+         </div>    
+
+         <div class="bg-white p-8 sm:p-12 rounded-3xl border border-slate-200/60 shadow-premium space-y-6">    
+             <p class="text-slateBrand-700 leading-relaxed text-center max-w-2xl mx-auto">    
+                 Connect physical client interactions straight to dynamic feedback forms, digital business profiles, table menus, and analytics tunnels.    
+             </p>    
+
+             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">    
+                 <div class="p-5 rounded-2xl bg-[#fafbfa] border border-slate-100 space-y-1">    
+                     <h4 class="font-bold text-slateBrand-900 text-sm">Dynamic Review QR</h4>    
+                     <p class="text-xs text-slate-500 leading-relaxed">Instant redirection to Google Review panels with targeted rating triggers.</p>    
+                 </div>    
+                 <div class="p-5 rounded-2xl bg-[#fafbfa] border border-slate-100 space-y-1">    
+                     <h4 class="font-bold text-slateBrand-900 text-sm">VCard Business Profiles</h4>    
+                     <p class="text-xs text-slate-500 leading-relaxed">Elegant digital business profiles built to save coordinates on mobile sweeps.</p>    
+                 </div>    
+                 <div class="p-5 rounded-2xl bg-[#fafbfa] border border-slate-100 space-y-1">    
+                     <h4 class="font-bold text-slateBrand-900 text-sm">Live Scan Analytics</h4>    
+                     <p class="text-xs text-slate-500 leading-relaxed">Identify sweep count, precise local coordinates, and peak engagement times.</p>    
+                 </div>    
+             </div>    
+         </div>    
+
+         <!-- LIVE INTERACTIVE QR SIMULATOR -->    
+         <div class="bg-white p-8 sm:p-12 rounded-3xl border border-slate-200 shadow-premium space-y-8">    
+             <div class="text-center space-y-2">    
+                 <h3 class="text-2xl font-extrabold text-slateBrand-950">Dynamic QR Previewer</h3>    
+                 <p class="text-xs text-slate-500">Edit parameters dynamically to compile and preview your physical QR card.</p>    
+             </div>    
+
+             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">    
+                 <div class="space-y-4">    
+                     <div class="space-y-1">    
+                         <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider">Campaign Target Template</label>    
+                         <select id="qr-select-temp" onchange="runQRPreview()" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-skyBrand-500 text-slateBrand-700 font-semibold">    
+                             <option value="star">⭐ Google Review Capture Card</option>    
+                             <option value="card">📇 Tap VCard Business Profile</option>    
+                             <option value="dining">🍴 Restaurant Menu / Table Display</option>    
+                         </select>    
+                     </div>    
+                     <div class="space-y-1">    
+                         <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider">Dynamic Redirection Target URL</label>    
+                         <input id="qr-input-url" type="text" value="https://google.com/maps/place/scanista" oninput="runQRPreview()" class="w-full bg-slate-50 border border-slate-200 focus:bg-white rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-skyBrand-500 text-slateBrand-700">    
+                     </div>    
+                 </div>    
+
+                 <!-- Card graphic viewport representation -->    
+                 <div class="flex justify-center">    
+                     <div class="bg-slateBrand-900 text-white p-6 rounded-2xl shadow-xl w-full max-w-xs text-center space-y-4 border border-slateBrand-950">    
+                         <span id="qr-lbl-header" class="text-[10px] font-bold text-skyBrand-400 uppercase tracking-widest">Google Review Capture Card</span>    
+
+                         <div class="p-4 bg-white rounded-xl inline-block shadow-inner mx-auto">    
+                             <svg class="w-36 h-36 text-slateBrand-900" viewBox="0 0 100 100" fill="currentColor">    
+                                 <rect x="5" y="5" width="20" height="20" /> <rect x="10" y="10" width="10" height="10" fill="white" />    
+                                 <rect x="75" y="5" width="20" height="20" /> <rect x="80" y="10" width="10" height="10" fill="white" />    
+                                 <rect x="5" y="75" width="20" height="20" /> <rect x="10" y="80" width="10" height="10" fill="white" />    
+                                 <rect x="42" y="42" width="16" height="16" />    
+                                 <rect x="35" y="5" width="10" height="10" /> <rect x="55" y="15" width="5" height="10" />    
+                                 <rect x="40" y="25" width="15" height="5" /> <rect x="15" y="35" width="10" height="10" />    
+                                 <rect x="80" y="35" width="15" height="15" /> <rect x="65" y="65" width="10" height="10" />    
+                                 <rect x="35" y="80" width="10" height="15" /> <rect x="50" y="75" width="15" height="10" />    
+                                 <rect x="75" y="75" width="15" height="15" />    
+                             </svg>    
+                         </div>    
+
+                         <div class="space-y-1">    
+                             <h5 class="text-xs font-bold font-serif italic">Scanista Dynamic Bridge</h5>    
+                             <p id="qr-lbl-url" class="text-[9px] text-slate-400 truncate max-w-[200px] mx-auto font-mono">https://google.com/maps/place/scanista</p>    
+                         </div>    
+                     </div>    
+                 </div>    
+             </div>    
+
+             <div class="text-center pt-4">    
+                 <button onclick="window.location.hash='#contact'" class="px-8 py-3.5 bg-slateBrand-900 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-widest rounded-xl transition-all shadow-md">    
+                     Launch My QR Campaign    
+                 </button>    
+             </div>    
+         </div>    
+
+     </div>    
+ </div>    
+
+
+ <!-- ================= VIEW: DIGITAL MARKETING ================= -->    
+ <div id="view-marketing" class="page-view hidden opacity-0 translate-y-4 duration-500 py-24">    
+     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">    
+
+         <div class="text-center space-y-4">    
+             <span class="px-3 py-1.5 bg-skyBrand-100 text-skyBrand-900 rounded-full text-xs font-bold uppercase tracking-widest">Grow Smarter</span>    
+             <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-slateBrand-950">Digital Marketing</h1>    
+             <p class="text-xl text-slateBrand-600 font-serif italic">Aligning Your Brand Presence with the Future of Search</p>    
+             <div class="h-1 w-20 bg-skyBrand-500 mx-auto rounded-full"></div>    
+         </div>    
+
+         <div class="prose prose-slate max-w-none text-slateBrand-600 leading-relaxed text-base space-y-6">    
+             <p>    
+                 With AI engines reshaping standard browser routines, old-school keyword targeting has run dry. Visibility tomorrow means optimization geared directly to satisfy search engine API queries (GEO & AEO), while maintaining elegant, highly persuasive copy foundations.    
+             </p>    
+         </div>    
+
+         <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">    
+             <div class="p-6 bg-white border border-slate-150 rounded-2xl shadow-sm space-y-2">    
+                 <span class="text-[10px] font-bold text-skyBrand-600 block uppercase tracking-wider">AEO & GEO</span>    
+                 <h4 class="font-bold text-slateBrand-950 text-sm">Generative Engine Optimization</h4>    
+                 <p class="text-xs text-slate-500 leading-relaxed">Structuring backend system documents to allow leading AI models to accurately discover and cite your coordinates.</p>    
+             </div>    
+             <div class="p-6 bg-white border border-slate-150 rounded-2xl shadow-sm space-y-2">    
+                 <span class="text-[10px] font-bold text-skyBrand-600 block uppercase tracking-wider">Tone System</span>    
+                 <h4 class="font-bold text-slateBrand-950 text-sm">AI Content Foundations</h4>    
+                 <p class="text-xs text-slate-500 leading-relaxed">Generating precise context templates that allow staff to output thousands of premium copies keeping your clear voice.</p>    
+             </div>    
+             <div class="p-6 bg-white border border-slate-150 rounded-2xl shadow-sm space-y-2">    
+                 <span class="text-[10px] font-bold text-skyBrand-600 block uppercase tracking-wider">Identity</span>    
+                 <h4 class="font-bold text-slateBrand-950 text-sm">Brand & Precision Graphics</h4>    
+                 <p class="text-xs text-slate-500 leading-relaxed">Sleek modern UI geometries, clean vector configurations, and customized design suites designed entirely to establish prestige.</p>    
+             </div>    
+         </div>    
+
+         <div class="bg-slateBrand-950 text-white p-8 sm:p-12 rounded-3xl text-center space-y-4">    
+             <h3 class="text-xl font-bold">Ready to out-structure your competition?</h3>    
+             <a href="#intelligence" class="inline-block bg-skyBrand-500 hover:bg-skyBrand-600 text-white font-bold px-8 py-3.5 rounded-xl text-xs uppercase tracking-widest shadow-md">    
+                 Build My Personalized Intelligence Blueprint™    
+             </a>    
+         </div>    
+
+     </div>    
+ </div>    
+
+
+ <!-- ================= VIEW: INDUSTRIES ================= -->    
+ <div id="view-industries" class="page-view hidden opacity-0 translate-y-4 duration-500 py-24">    
+     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">    
+
+         <div class="text-center space-y-4">    
+             <span class="px-3 py-1.5 bg-skyBrand-100 text-skyBrand-900 rounded-full text-xs font-bold uppercase tracking-widest">Industry Depth</span>    
+             <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-slateBrand-950">Industries Served</h1>    
+             <p class="text-xl text-slateBrand-600 font-serif italic">Bespoke Intelligence Blueprints Across Verticals</p>    
+             <div class="h-1 w-20 bg-skyBrand-500 mx-auto rounded-full"></div>    
+         </div>    
+
+         <div class="space-y-8">    
+             <p class="text-slateBrand-500 text-center max-w-md mx-auto text-xs sm:text-sm">    
+                 Select your professional category below to preview your target configuration recommendations, bottlenecks, and real outcomes.    
+             </p>    
+
+             <!-- Industry Matrix buttons grid -->    
+             <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3" id="ind-matrix-container">    
+                 <!-- Instantiated dynamically -->    
+             </div>    
+
+             <!-- Sector view detail container -->    
+             <div class="bg-white p-8 sm:p-12 rounded-3xl border border-slate-200 shadow-xl space-y-6" id="sector-display-panel">    
+                 <div class="flex items-center gap-4">    
+                     <div class="w-12 h-12 rounded-2xl bg-skyBrand-50 text-skyBrand-600 flex items-center justify-center font-bold shadow-sm" id="sec-icon-target">    
+                         <i data-lucide="shield"></i>    
+                     </div>    
+                     <div class="space-y-1">    
+                         <h3 class="text-xl font-extrabold text-slateBrand-950" id="sec-title-target">Consultants</h3>    
+                         <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Operational Transformation Case</span>    
+                     </div>    
+                 </div>    
+
+                 <!-- Comparative columns -->    
+                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 border-t border-slate-100">    
+                     <div class="space-y-1">    
+                         <span class="text-[9px] font-extrabold text-red-500 uppercase tracking-wider block">Raw Bottleneck</span>    
+                         <p class="text-xs text-slate-600 leading-relaxed" id="sec-bottleneck-target">Messy case templates, manually drafting duplicate reviews logs, disorganized brief files.</p>    
+                     </div>    
+                     <div class="space-y-1">    
+                         <span class="text-[9px] font-extrabold text-skyBrand-600 uppercase tracking-wider block">Scanista System</span>    
+                         <p class="text-xs text-slate-600 leading-relaxed" id="sec-solution-target">Custom VCard portfolios, target prompt instruction matrices to auto-generate review forms safely.</p>    
+                     </div>    
+                     <div class="space-y-1">    
+                         <span class="text-[9px] font-extrabold text-emerald-500 uppercase tracking-wider block">Outcome Yield</span>    
+                         <p class="text-xs text-slate-600 leading-relaxed" id="sec-outcome-target">Reclaims approximately 12 weekly operational hours across partner accounts.</p>    
+                     </div>    
+                 </div>    
+             </div>    
+
+             <div class="text-center">    
+                 <a href="#intelligence" class="inline-block bg-slateBrand-900 hover:bg-slate-800 text-white font-bold px-8 py-4 rounded-xl text-xs uppercase tracking-widest shadow-md">    
+                     Build My Personalized Intelligence Blueprint™    
+                 </a>    
+             </div>    
+         </div>    
+
+     </div>    
+ </div>    
+
+
+ <!-- ================= VIEW: RESOURCES ================= -->    
+ <div id="view-resources" class="page-view hidden opacity-0 translate-y-4 duration-500 py-24">    
+     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">    
+
+         <div class="text-center space-y-4">    
+             <span class="px-3 py-1.5 bg-skyBrand-100 text-skyBrand-900 rounded-full text-xs font-bold uppercase tracking-widest">Knowledge Lab</span>    
+             <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-slateBrand-950">Resource Center</h1>    
+             <p class="text-xl text-slateBrand-600 font-serif italic">Free educational templates, prompt systems, and tactical guides</p>    
+             <div class="h-1 w-20 bg-skyBrand-500 mx-auto rounded-full"></div>    
+         </div>    
+
+         <div class="flex flex-wrap items-center justify-center gap-2">    
+             <button onclick="runResourceFilter('all')" class="btn-filter-res px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-slateBrand-900 text-white transition-all">All Resources</button>    
+             <button onclick="runResourceFilter('guides')" class="btn-filter-res px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-white text-slate-500 border border-slate-200 transition-all">AI Guides</button>    
+             <button onclick="runResourceFilter('prompts')" class="btn-filter-res px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-white text-slate-500 border border-slate-200 transition-all">Prompt Library</button>    
+             <button onclick="runResourceFilter('tutorials')" class="btn-filter-res px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-white text-slate-500 border border-slate-200 transition-all">Tutorials</button>    
+         </div>    
+
+         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6" id="resources-cards-matrix">    
+             <!-- Loaded dynamically -->    
+         </div>    
+
+         <div class="p-8 bg-slate-50 border border-slate-200 rounded-3xl text-center space-y-4">    
+             <h3 class="text-base font-bold text-slateBrand-950">Looking for a specific, tailored file template?</h3>    
+             <a href="#intelligence" class="inline-block bg-slateBrand-900 hover:bg-slate-800 text-white font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-widest transition-transform hover:-translate-y-0.5 shadow-md">    
+                 Build My Personalized Intelligence Blueprint™    
+             </a>    
+         </div>    
+
+     </div>    
+ </div>    
+
+
+ <!-- ================= VIEW: ABOUT ================= -->    
+ <div id="view-about" class="page-view hidden opacity-0 translate-y-4 duration-500 py-24">    
+     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">    
+
+         <div class="text-center space-y-4">    
+             <span class="px-3 py-1.5 bg-skyBrand-100 text-skyBrand-900 rounded-full text-xs font-bold uppercase tracking-widest">Our Blueprint</span>    
+             <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-slateBrand-950">About Scanista</h1>    
+             <p class="text-xl text-slateBrand-600 font-serif italic">Simplifying Complexity, Amplifying Human Context</p>    
+             <div class="h-1 w-20 bg-skyBrand-500 mx-auto rounded-full"></div>    
+         </div>    
+
+         <div class="bg-white p-8 sm:p-12 rounded-3xl border border-slate-200 shadow-xl space-y-8 text-slateBrand-700 leading-relaxed text-base">    
+             <div class="space-y-4">    
+                 <h2 class="text-2xl font-extrabold text-slateBrand-950">Our Mission</h2>    
+                 <p>    
+                     We believe AI should never feel confusing, clinical, or intimidating. Our mission is to help founders, operators, and enterprises organize their knowledge baselines first—so technology becomes approachable, practical, and highly valuable from day one.    
+                 </p>    
+             </div>    
+
+             <div class="space-y-6 pt-4">    
+                 <h2 class="text-2xl font-extrabold text-slateBrand-950">Our Philosophy</h2>    
+                 <p>    
+                     Technology is only as powerful as the context it is supplied. At Scanista, we guide you to build structure before attempting automation:    
+                 </p>    
+
+                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-2">    
+                     <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 space-y-2">    
+                         <h4 class="font-bold text-slateBrand-950 text-sm">Clarity Over Complexity</h4>    
+                         <p class="text-xs text-slate-500 leading-relaxed">Streamlining steps to remove useless layers before installing integrations.</p>    
+                     </div>    
+                     <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 space-y-2">    
+                         <h4 class="font-bold text-slateBrand-950 text-sm">Organization First</h4>    
+                         <p class="text-xs text-slate-500 leading-relaxed">Securing, cleaning, and structuring your private context directories cleanly.</p>    
+                     </div>    
+                     <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 space-y-2">    
+                         <h4 class="font-bold text-slateBrand-950 text-sm">Empowerment</h4>    
+                         <p class="text-xs text-slate-500 leading-relaxed">Leaving you with portable blueprints you can adjust as your business scales.</p>    
+                     </div>    
+                 </div>    
+             </div>    
+         </div>    
+
+     </div>    
+ </div>    
+
+
+ <!-- ================= VIEW: CONTACT ================= -->    
+ <div id="view-contact" class="page-view hidden opacity-0 translate-y-4 duration-500 py-24">    
+     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">    
+
+         <div class="text-center space-y-4">    
+             <span class="px-3 py-1.5 bg-skyBrand-100 text-skyBrand-900 rounded-full text-xs font-bold uppercase tracking-widest">Connect Realms</span>    
+             <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-slateBrand-950">Let's Build Something Clean</h1>    
+             <p class="text-xl text-slateBrand-600 font-serif italic">Ready to structure your Personalized Intelligence Blueprint™?</p>    
+             <div class="h-1 w-20 bg-skyBrand-500 mx-auto rounded-full"></div>    
+         </div>    
+
+         <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">    
+
+             <div class="md:col-span-5 space-y-6">    
+                 <div class="bg-white p-6 rounded-2xl border border-slate-200/60 shadow-premium space-y-4">    
+                     <h3 class="font-bold text-slateBrand-950 text-base">Contact Options</h3>    
+                     <div class="space-y-4 text-xs sm:text-sm text-slate-600">    
+                         <a href="mailto:hello@scanista.com" class="flex items-center gap-3 hover:text-skyBrand-600 transition-all">    
+                             <div class="p-2.5 rounded-xl bg-skyBrand-50 text-skyBrand-600"><i data-lucide="mail" class="w-4 h-4"></i></div>    
+                             <span>hello@scanista.com</span>    
+                         </a>    
+                         <div class="flex items-center gap-3">    
+                             <div class="p-2.5 rounded-xl bg-skyBrand-50 text-skyBrand-600"><i data-lucide="phone-call" class="w-4 h-4"></i></div>    
+                             <span>Discovery Call Scheduling</span>    
+                         </div>    
+                     </div>    
+                 </div>    
+
+                 <div class="bg-slateBrand-900 text-white p-6 rounded-2xl shadow-premium space-y-4 relative overflow-hidden">    
+                     <div class="absolute -right-8 -bottom-8 w-20 h-20 bg-skyBrand-500/10 rounded-full"></div>    
+                     <h4 class="font-extrabold text-sm text-skyBrand-400 uppercase tracking-widest">Book Consultation</h4>    
+                     <p class="text-xs text-slate-300">Select an upcoming open weekday slot to schedule a call instantly:</p>    
+
+                     <div class="grid grid-cols-3 gap-2">    
+                         <button onclick="selectBookingDate(this)" class="sched-btn p-2 rounded-lg bg-white/10 text-center text-xs font-bold hover:bg-white/20 transition-all text-slate-300">Jul 13</button>    
+                         <button onclick="selectBookingDate(this)" class="sched-btn p-2 rounded-lg bg-white/10 text-center text-xs font-bold hover:bg-white/20 transition-all text-slate-300">Jul 14</button>    
+                         <button onclick="selectBookingDate(this)" class="sched-btn p-2 rounded-lg bg-white/10 text-center text-xs font-bold hover:bg-white/20 transition-all text-slate-300">Jul 15</button>    
+                     </div>    
+
+                     <button onclick="submitBooking()" class="w-full py-2.5 bg-skyBrand-500 hover:bg-skyBrand-600 text-white text-xs font-extrabold uppercase tracking-widest rounded-lg transition-colors">    
+                         Book Blueprint Chat    
+                     </button>    
+                 </div>    
+             </div>    
+
+             <div class="md:col-span-7 bg-white p-8 sm:p-10 rounded-3xl border border-slate-200 shadow-xl">    
+                 <form id="contact-panel-form" onsubmit="handleContactSubmission(event)" class="space-y-4">    
+                     <div class="grid grid-cols-2 gap-4">    
+                         <div class="space-y-1">    
+                             <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider">First Name</label>    
+                             <input type="text" required class="w-full bg-slate-50 border border-slate-200 focus:bg-white rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-skyBrand-500 text-slateBrand-700">    
+                         </div>    
+                         <div class="space-y-1">    
+                             <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider">Last Name</label>    
+                             <input type="text" required class="w-full bg-slate-50 border border-slate-200 focus:bg-white rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-skyBrand-500 text-slateBrand-700">    
+                         </div>    
+                     </div>    
+
+                     <div class="space-y-1">    
+                         <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider">Email Address</label>    
+                         <input type="email" required class="w-full bg-slate-50 border border-slate-200 focus:bg-white rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-skyBrand-500 text-slateBrand-700">    
+                     </div>    
+
+                     <div class="space-y-1">    
+                         <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider">Profession or Industry</label>    
+                         <input type="text" required placeholder="e.g. Executive Consultant, Software Lead" class="w-full bg-slate-50 border border-slate-200 focus:bg-white rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-skyBrand-500 text-slateBrand-700">    
+                     </div>    
+
+                     <div class="space-y-1">    
+                         <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider">My Primary Workflow Target</label>    
+                         <textarea rows="3" placeholder="Tell us about your manual bottlenecks or database files..." class="w-full bg-slate-50 border border-slate-200 focus:bg-white rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-skyBrand-500 text-slateBrand-700"></textarea>    
+                     </div>    
+
+                     <button type="submit" class="w-full py-4 bg-slateBrand-900 hover:bg-slate-800 text-white font-bold rounded-2xl text-xs uppercase tracking-widest transition-transform hover:-translate-y-0.5 shadow-md">    
+                         Submit Discovery Request    
+                     </button>    
+                 </form>    
+
+                 <div id="contact-panel-success" class="hidden text-center py-12 space-y-4">    
+                     <div class="w-14 h-14 rounded-full bg-emerald-50 text-emerald-500 flex items-center justify-center mx-auto shadow-sm">    
+                         <i data-lucide="check" class="w-6 h-6"></i>    
+                     </div>    
+                     <h4 class="text-xl font-extrabold text-slateBrand-950">Details Recieved</h4>    
+                     <p class="text-xs text-slate-500 leading-relaxed max-w-xs mx-auto">    
+                         Our blueprint strategist will analyze your profession parameters and reach out within 12 business hours.    
+                     </p>    
+                 </div>    
+             </div>    
+
+         </div>    
+
+     </div>    
+ </div>    
+
+
+ <!-- ================= VIEW: SCANISTA ACADEMY™ ================= -->    
+ <div id="view-academy" class="page-view hidden opacity-0 translate-y-4 duration-500 py-24">    
+     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">    
+
+         <div class="text-center space-y-4">    
+             <span class="px-3 py-1.5 bg-skyBrand-100 text-skyBrand-900 rounded-full text-xs font-bold uppercase tracking-widest">Interactive Classroom</span>    
+             <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-slateBrand-950">Scanista Academy™</h1>    
+             <p class="text-xl text-slateBrand-600 font-serif italic">Structure-First Prompting Masterclasses</p>    
+             <div class="h-1 w-20 bg-skyBrand-500 mx-auto rounded-full"></div>    
+         </div>    
+
+         <!-- Syllabus list layout -->    
+         <div class="grid grid-cols-1 md:grid-cols-12 gap-8">    
+
+             <div class="md:col-span-8 space-y-6">    
+                 <div class="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200/60 shadow-premium space-y-4">    
+                     <h3 class="text-xl font-extrabold text-slateBrand-950">Active Class Curriculum</h3>    
+
+                     <!-- Course Item 1 -->    
+                     <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 flex justify-between items-center gap-4">    
+                         <div class="space-y-1">    
+                             <span class="text-[9px] font-bold text-skyBrand-600 uppercase tracking-widest">Module 01</span>    
+                             <h4 class="font-extrabold text-slateBrand-950 text-sm">Context Engineering Baselines</h4>    
+                             <p class="text-xs text-slate-500">Unlocking prompt stability, formatting arrays, and system context variables.</p>    
+                         </div>    
+                         <span class="text-[10px] font-bold px-2.5 py-1 bg-skyBrand-100 text-skyBrand-800 rounded-full shrink-0">Open</span>    
+                     </div>    
+
+                     <!-- Course Item 2 -->    
+                     <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 flex justify-between items-center gap-4 opacity-75">    
+                         <div class="space-y-1">    
+                             <span class="text-[9px] font-bold text-slate-400 uppercase tracking-widest">Module 02</span>    
+                             <h4 class="font-extrabold text-slateBrand-950 text-sm">Corporate Database Vectors</h4>    
+                             <p class="text-xs text-slate-500">Transforming local text vectors inside LLM directories safely.</p>    
+                         </div>    
+                         <span class="text-[10px] font-bold px-2.5 py-1 bg-slate-200 text-slate-600 rounded-full shrink-0">Locked</span>    
+                     </div>    
+                 </div>    
+             </div>    
+
+             <!-- Side interactive educational quiz -->    
+             <div class="md:col-span-4 bg-white p-6 rounded-3xl border border-slate-200 shadow-premium space-y-6">    
+                 <div class="space-y-1">    
+                     <span class="text-[9px] font-extrabold text-skyBrand-600 uppercase tracking-widest">Mini Diagnostic</span>    
+                     <h4 class="font-bold text-slateBrand-950 text-sm">Is your data Vector-Ready?</h4>    
+                     <p class="text-xs text-slate-500 leading-relaxed">Quickly test your systemization baseline scores:</p>    
+                 </div>    
+
+                 <div id="quiz-box-card" class="space-y-3">    
+                     <p class="text-xs font-bold text-slate-700">Q: Where is your business documentation stored?</p>    
+                     <button onclick="answerAcadQuiz(true)" class="w-full p-3 rounded-xl border border-slate-200 hover:border-skyBrand-500 text-left text-xs font-medium bg-slate-55 transition-colors">Multiple unlinked PDF/Text files</button>    
+                     <button onclick="answerAcadQuiz(false)" class="w-full p-3 rounded-xl border border-slate-200 hover:border-skyBrand-500 text-left text-xs font-medium bg-slate-55 transition-colors">Unified, structured Markdown directory</button>    
+                 </div>    
+
+                 <div id="quiz-result-msg" class="hidden p-4 bg-skyBrand-50 border border-skyBrand-100 rounded-2xl text-xs text-skyBrand-900 leading-relaxed">    
+                     <!-- Populated on click -->    
+                 </div>    
+             </div>    
+
+         </div>    
+
+     </div>    
+ </div>    
+
+
+ <!-- ================= VIEW: CLIENT WORKSPACE PORTAL ================= -->    
+ <div id="view-portal" class="page-view hidden opacity-0 translate-y-4 duration-500 py-24">    
+     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">    
+
+         <!-- Interface Header -->    
+         <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-6 border-b border-slate-200/60">    
+             <div class="space-y-1">    
+                 <div class="flex items-center gap-2">    
+                     <span class="px-2 py-0.5 rounded bg-skyBrand-100 text-skyBrand-800 text-[10px] font-extrabold uppercase tracking-widest">SANDBOX SYSTEM</span>    
+                     <span class="text-xs text-slate-400 font-semibold">Active Session</span>    
+                 </div>    
+                 <h1 class="text-3xl font-extrabold text-slateBrand-950">Workspace Portal</h1>    
+             </div>    
+             <div class="flex gap-3">    
+                 <button onclick="openMockUploader()" class="px-5 py-2.5 bg-slate-100 hover:bg-slate-200 border border-slate-200 text-slateBrand-900 font-bold rounded-xl text-xs uppercase tracking-wider flex items-center gap-1.5 transition-colors">    
+                     <i data-lucide="upload-cloud" class="w-4 h-4"></i> Add Knowledge Source    
+                 </button>    
+                 <a href="#intelligence" class="px-5 py-2.5 bg-skyBrand-600 hover:bg-skyBrand-700 text-white font-bold rounded-xl text-xs uppercase tracking-wider flex items-center gap-1.5 transition-colors">    
+                     <i data-lucide="sparkles" class="w-4 h-4"></i> Build Full Blueprint    
+                 </a>    
+             </div>    
+         </div>    
+
+         <!-- Dashboard workspace sections -->    
+         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">    
+
+             <!-- Left core workspace directories -->    
+             <div class="lg:col-span-8 space-y-8">    
+
+                 <!-- Vector Files Panel -->    
+                 <div class="bg-white p-6 rounded-3xl border border-slate-200/60 shadow-premium space-y-4">    
+                     <h3 class="font-extrabold text-slateBrand-950 text-base">Workspace Context Directories</h3>    
+
+                     <div class="overflow-x-auto">    
+                         <table class="w-full text-left text-xs">    
+                             <thead>    
+                                 <tr class="border-b border-slate-100 text-slate-400 font-bold uppercase tracking-wider">    
+                                     <th class="pb-3">Source Name</th>    
+                                     <th class="pb-3">File Type</th>    
+                                     <th class="pb-3">Indexing Status</th>    
+                                     <th class="pb-3 text-right">Action</th>    
+                                 </tr>    
+                             </thead>    
+                             <tbody class="divide-y divide-slate-50 font-medium text-slateBrand-800" id="portal-files-body">    
+                                 <tr>    
+                                     <td class="py-3 flex items-center gap-2">    
+                                         <i data-lucide="file-text" class="w-4 h-4 text-skyBrand-500"></i> CorporateVoiceGuide.pdf    
+                                     </td>    
+                                     <td class="py-3">PDF Document</td>    
+                                     <td class="py-3"><span class="px-2 py-0.5 bg-emerald-50 text-emerald-700 rounded-full text-[10px] font-bold">100% Vectorized</span></td>    
+                                     <td class="py-3 text-right"><button onclick="removePortalFile(this)" class="text-red-500 hover:underline">Remove</button></td>    
+                                 </tr>    
+                                 <tr>    
+                                     <td class="py-3 flex items-center gap-2">    
+                                         <i data-lucide="file-text" class="w-4 h-4 text-skyBrand-500"></i> standard_operating_procedures_v4.md    
+                                     </td>    
+                                     <td class="py-3">Markdown File</td>    
+                                     <td class="py-3"><span class="px-2 py-0.5 bg-emerald-50 text-emerald-700 rounded-full text-[10px] font-bold">100% Vectorized</span></td>    
+                                     <td class="py-3 text-right"><button onclick="removePortalFile(this)" class="text-red-500 hover:underline">Remove</button></td>    
+                                 </tr>    
+                             </tbody>    
+                         </table>    
+                     </div>    
+                 </div>    
+
+                 <!-- Sandbox Prompt builder workspace -->    
+                 <div class="bg-white p-6 rounded-3xl border border-slate-200/60 shadow-premium space-y-6">    
+                     <div class="space-y-1">    
+                         <h3 class="font-extrabold text-slateBrand-950 text-base">Interactive Prompt Customizer</h3>    
+                         <p class="text-xs text-slate-500 leading-normal">Select variables below to adjust and test the prompt generation context on the fly.</p>    
+                     </div>    
+
+                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">    
+                         <div class="space-y-1">    
+                             <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider">Select Persona Role</label>    
+                             <select id="portal-role-select" onchange="runPortalSandbox()" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-skyBrand-500 font-semibold text-slate-700">    
+                                 <option value="Executive Director">Founder / Executive Director</option>    
+                                 <option value="Systems Architect">Software Architect / Engineer</option>    
+                                 <option value="Copy Lead">Creative Director / Copywriter</option>    
+                             </select>    
+                         </div>    
+                         <div class="space-y-1">    
+                             <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider">Select Tone Constraint</label>    
+                             <select id="portal-tone-select" onchange="runPortalSandbox()" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-skyBrand-500 font-semibold text-slate-700">    
+                                 <option value="Minimalist & Precise">Direct & Minimalist (Apple/Linear Style)</option>    
+                                 <option value="Thorough & Structural">Highly Detailed & Technical</option>    
+                                 <option value="Conversational & Fluid">Warm, Friendly & Clear</option>    
+                             </select>    
+                         </div>    
+                     </div>    
+
+                     <div class="space-y-2">    
+                         <div class="flex justify-between items-center text-xs">    
+                             <span class="font-bold text-slate-400 uppercase tracking-widest">Compiled Context Block</span>    
+                             <button onclick="copyPortalSandboxText()" class="text-skyBrand-600 hover:text-skyBrand-700 font-bold flex items-center gap-1">    
+                                 <i data-lucide="copy" class="w-3.5 h-3.5"></i> <span id="portal-copy-lbl">Copy Prompt</span>    
+                             </button>    
+                         </div>    
+                         <pre id="portal-sandbox-output" class="bg-slate-900 text-slate-100 rounded-2xl p-5 text-xs font-mono overflow-x-auto hide-scrollbar max-h-[220px] leading-relaxed">
+
+
+
+PORTAL BLUEPRINT FRAMEWORK
+
+You are the active context agent executing as a [Executive Director].
+Unify results strictly under [Minimalist & Precise] rules.
+
+PARAMETERS
+
+Output structure must maintain absolute precision, skipping generic conversational intros.
+
+Index parameters using raw local Markdown lists.
+
+Avoid robotic fluff, prioritizing direct active verbs.</pre>
+</div>
+</div>
+
+</div>    
+
+              <!-- Right sidebar user statistics -->    
+              <div class="lg:col-span-4 space-y-8">    
+
+                  <div class="bg-white p-6 rounded-3xl border border-slate-200/60 shadow-premium space-y-4">    
+                      <h3 class="font-extrabold text-slateBrand-950 text-sm">System Health Specs</h3>    
+
+                      <div class="space-y-4 text-xs font-semibold text-slate-600">    
+                          <div class="flex justify-between">    
+                              <span>Knowledge Vectors Index</span>    
+                              <span class="text-emerald-600">Locked & Secured</span>    
+                          </div>    
+                          <div class="flex justify-between">    
+                              <span>Last Sync Date</span>    
+                              <span class="text-slateBrand-900">Today, 10:21 AM</span>    
+                          </div>    
+                          <div class="flex justify-between">    
+                              <span>Workspace Tokens</span>    
+                              <span class="text-slateBrand-900">4,120 / Unlimited</span>    
+                          </div>    
+                      </div>    
+                  </div>    
+
+                  <!-- Private Client updates panel -->    
+                  <div class="bg-slateBrand-900 text-white p-6 rounded-3xl shadow-premium space-y-4 relative overflow-hidden">    
+                      <div class="absolute -right-8 -bottom-8 w-20 h-20 bg-skyBrand-500/10 rounded-full"></div>    
+                      <h4 class="font-bold text-sm text-skyBrand-400 uppercase tracking-widest">Recent Portal Releases</h4>    
+                      <p class="text-xs text-slate-300 leading-relaxed">System Vector alignment logs V4.2 published successfully. Prompt personas refreshed for Gemini-1.5 models.</p>    
+                  </div>    
+
+              </div>    
+
+          </div>    
+
+      </div>    
+  </div>
+
+  </main>      <!-- Custom Floating Dialog Mock Uploader Modal (For Client Portal) -->      <div id="uploader-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-slateBrand-950/80 backdrop-blur-sm transition-opacity duration-300">    
+      <div class="relative bg-white rounded-3xl max-w-md w-full shadow-2xl overflow-hidden p-8 space-y-6">    
+          <div class="flex justify-between items-center">    
+              <h4 class="text-lg font-bold text-slateBrand-950">Add Knowledge Source</h4>    
+              <button onclick="closeMockUploader()" class="p-1 rounded-full bg-slate-100 hover:bg-slate-200 transition-colors">    
+                  <i data-lucide="x" class="w-5 h-5"></i>    
+              </button>    
+          </div>    <div class="space-y-4">    
+          <div class="space-y-1">    
+              <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider">Document Name</label>    
+              <input id="mock-file-name" type="text" value="NewOpsNotes.txt" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-skyBrand-500 text-slateBrand-700">    
+          </div>    
+          <div class="space-y-1">    
+              <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider">Format</label>    
+              <select id="mock-file-format" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-skyBrand-500 text-slateBrand-700">    
+                  <option value="TXT Document">Plain Text File (.txt)</option>    
+                  <option value="PDF Document">PDF Document (.pdf)</option>    
+                  <option value="Markdown File">Markdown File (.md)</option>    
+              </select>    
+          </div>    
+
+          <button onclick="submitMockFile()" class="w-full py-3 bg-skyBrand-500 hover:bg-skyBrand-600 text-white font-bold text-xs uppercase tracking-widest rounded-xl transition-colors">    
+              Simulate Upload & Indexing    
+          </button>    
+      </div>    
+  </div>
+
+  </div>      <!-- Unified Brand Footer & Philosophy Banner -->      <footer class="bg-slateBrand-950 text-slate-400 border-t border-slate-900 py-20 relative overflow-hidden">    
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,_var(--tw-gradient-stops))] from-skyBrand-900/10 via-transparent to-transparent"></div>    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">    
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start justify-between">    
+
+          <div class="lg:col-span-5 space-y-4">    
+              <div class="flex items-center gap-3">    
+                  <svg viewBox="0 0 64 48" class="w-8 h-6 text-white" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">    
+                      <path d="M18 40C12 40 8 36 8 30C8 24.5 12.5 21 17.5 21C18.5 14.5 24 10 31 10C39 10 45.5 16 46 23.5C51 23.5 56 27.5 56 33C56 38.5 51.5 40 47.5 40H18Z" />    
+                  </svg>    
+                  <span class="text-xl font-extrabold text-white tracking-tight">Scanista™</span>    
+              </div>    
+
+              <h4 class="text-white font-bold text-xs uppercase tracking-wider">Solve. Streamline.</h4>    
+
+              <p class="text-xs leading-relaxed max-w-md text-slate-400">    
+                  We organize your knowledge first so AI becomes clear, approachable, and valuable. Everything we build is designed to help you think more clearly, work more efficiently, and confidently embrace the future of AI.    
+              </p>    
+
+              <div class="pt-2 text-xs font-bold text-slate-300 space-y-1">    
+                  <span class="block">✓ Organize your knowledge.</span>    
+                  <span class="block">✓ Streamline your workflow.</span>    
+                  <span class="block">✓ Make better decisions.</span>    
+              </div>    
+          </div>    
+
+          <div class="lg:col-span-3 space-y-4">    
+              <h5 class="text-white font-bold text-xs uppercase tracking-wider">Offerings</h5>    
+              <ul class="space-y-2.5 text-xs text-slate-400">    
+                  <li><a href="#intelligence" class="hover:text-white transition-colors">Scanista Intelligence™</a></li>    
+                  <li><a href="#automation" class="hover:text-white transition-colors">AI Automation Units</a></li>    
+                  <li><a href="#qr" class="hover:text-white transition-colors">Scanista QR™ Bridges</a></li>    
+                  <li><a href="#marketing" class="hover:text-white transition-colors">GEO Digital Marketing</a></li>    
+              </ul>    
+          </div>    
+
+          <div class="lg:col-span-4 space-y-4">    
+              <h5 class="text-white font-bold text-xs uppercase tracking-wider">Resources</h5>    
+              <ul class="space-y-2.5 text-xs text-slate-400">    
+                  <li><a href="#resources" class="hover:text-white transition-colors">AI Strategy & Library</a></li>    
+                  <li><a href="#industries" class="hover:text-white transition-colors">Industry Configurations</a></li>    
+                  <li><a href="#about" class="hover:text-white transition-colors">Our Mission Philosophy</a></li>    
+                  <li><a href="#contact" class="hover:text-white transition-colors">Discovery Scheduling</a></li>    
+              </ul>    
+          </div>    
+
+      </div>    
+
+      <div class="pt-8 border-t border-slate-900 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-4">    
+          <span>&copy; 2026 Scanista™. All rights reserved.</span>    
+          <div class="flex gap-4">    
+              <a href="#home" class="hover:text-white">Top</a>    
+              <span class="text-slate-800">|</span>    
+              <a href="#about" class="hover:text-white">Our Mission</a>    
+          </div>    
+      </div>    
+  </div>
+
+  </footer>      <!-- INTERACTIVE CONTROL SCRIPT -->      <script>    
+      // Init Lucide Dynamic SVGs    
+      lucide.createIcons();    
+
+      // 1. Mobile Menu Drawer Toggle    
+      function toggleMobileMenu() {    
+          const menu = document.getElementById('mobile-menu');    
+          const icon = document.getElementById('menu-icon');    
+          menu.classList.toggle('hidden');    
+          if (menu.classList.contains('hidden')) {    
+              icon.setAttribute('data-lucide', 'menu');    
+          } else {    
+              icon.setAttribute('data-lucide', 'x');    
+          }    
+          lucide.createIcons();    
+      }    
+
+      // 2. SPA HASH ROUTER    
+      const viewsMap = {    
+          '': 'home',    
+          'home': 'home',    
+          'intelligence': 'intelligence',    
+          'automation': 'automation',    
+          'qr': 'qr',    
+          'marketing': 'marketing',    
+          'industries': 'industries',    
+          'resources': 'resources',    
+          'about': 'about',    
+          'contact': 'contact',    
+          'academy': 'academy',    
+          'portal': 'portal'    
+      };    
+
+      function routePage() {    
+          const hash = window.location.hash.replace('#', '') || 'home';    
+          const targetViewName = viewsMap[hash] || 'home';    
+
+          // Hide and slide down all views    
+          document.querySelectorAll('.page-view').forEach(view => {    
+              view.classList.add('hidden');    
+              view.classList.remove('opacity-100', 'translate-y-0');    
+          });    
+
+          const activeView = document.getElementById(`view-${targetViewName}`);    
+          if (activeView) {    
+              activeView.classList.remove('hidden');    
+              setTimeout(() => {    
+                  activeView.classList.add('opacity-100', 'translate-y-0');    
+              }, 50);    
+          }    
+
+          // Update navigation indicator active link styles    
+          document.querySelectorAll('.nav-link').forEach(link => {    
+              const linkHref = link.getAttribute('href');    
+              if (linkHref === `#${targetViewName}`) {    
+                  link.classList.add('text-skyBrand-600', 'border-b-2', 'border-skyBrand-500');    
+                  link.classList.remove('text-slateBrand-500');    
+              } else {    
+                  link.classList.remove('text-skyBrand-600', 'border-b-2', 'border-skyBrand-500');    
+                  link.classList.add('text-slateBrand-500');    
+              }    
+          });    
+
+          // Smooth scroll anchor to top on routing    
+          window.scrollTo({ top: 0, behavior: 'smooth' });    
+      }    
+
+      window.addEventListener('hashchange', routePage);    
+      window.addEventListener('load', () => {    
+          routePage();    
+          initIndustriesMatrix();    
+          initResourceGuides();    
+          runCalculations();    
+          runQRPreview();    
+          runPortalSandbox();    
+      });    
+
+
+      // 3. BEFORE & AFTER SYSTEM WORKFLOW SLIDER (HOME)    
+      function toggleVisualComp(state) {    
+          const btnBefore = document.getElementById('comp-btn-before');    
+          const btnAfter = document.getElementById('comp-btn-after');    
+          const panelBefore = document.getElementById('comp-panel-before');    
+          const panelAfter = document.getElementById('comp-panel-after');    
+
+          if (state === 'before') {    
+              btnBefore.className = 'px-4 py-1.5 rounded-xl text-xs font-bold bg-slateBrand-900 text-white shadow-sm transition-all';    
+              btnAfter.className = 'px-4 py-1.5 rounded-xl text-xs font-bold bg-slateBrand-200 text-slateBrand-700 transition-all';    
+              panelBefore.classList.remove('hidden');    
+              panelAfter.classList.add('hidden');    
+          } else {    
+              btnBefore.className = 'px-4 py-1.5 rounded-xl text-xs font-bold bg-slateBrand-200 text-slateBrand-700 transition-all';    
+              btnAfter.className = 'px-4 py-1.5 rounded-xl text-xs font-bold bg-skyBrand-600 text-white shadow-sm transition-all';    
+              panelBefore.classList.add('hidden');    
+              panelAfter.classList.remove('hidden');    
+          }    
+      }    
+
+
+      // 4. INTELLIGENCE DIAGNOSTIC ENGINE WIDGET    
+      let dRole = "";    
+      let dChallenge = "";    
+      let dPlatform = "";    
+
+      function diagNext(step, choice) {    
+          if (step === 1) {    
+              dRole = choice;    
+              document.getElementById('diag-step-1').classList.add('hidden');    
+              document.getElementById('diag-step-2').classList.remove('hidden');    
+              document.getElementById('diag-progress').style.width = '66%';    
+          } else if (step === 2) {    
+              dChallenge = choice;    
+              document.getElementById('diag-step-2').classList.add('hidden');    
+              document.getElementById('diag-step-3').classList.remove('hidden');    
+              document.getElementById('diag-progress').style.width = '100%';    
+          } else if (step === 3) {    
+              dPlatform = choice;    
+              document.getElementById('diag-step-3').classList.add('hidden');    
+
+              document.getElementById('diag-res-role').innerText = dRole;    
+              document.getElementById('diag-res-challenge').innerText = dChallenge;    
+              document.getElementById('diag-res-platform').innerText = dPlatform;    
+
+              document.getElementById('diag-code-output').innerText = `# CONTEXT-FIRST PROMPT FRAMEWORK    
+You are now configured as the system expert persona for a [${dRole}].
+Unify outputs strictly under [${dPlatform}] workspace guidelines.
+
+BEHAVIORS
+
+1. Eliminate robotic prefixes, conversational intros, or clinical warnings.
+
+
+2. Structure procedural results inside clean markdown frameworks.
+
+
+3. Solve [${dChallenge}] by keeping your outputs clear, concise, and professional.`;
+
+document.getElementById('diag-result').classList.remove('hidden');    
+         document.getElementById('diag-progress').style.width = '100%';    
+         document.getElementById('diag-progress').classList.remove('bg-skyBrand-600');    
+         document.getElementById('diag-progress').classList.add('bg-emerald-500');    
+     }    
+ }    
+
+ function diagBack(step) {    
+     if (step === 1) {    
+         document.getElementById('diag-step-2').classList.add('hidden');    
+         document.getElementById('diag-step-1').classList.remove('hidden');    
+         document.getElementById('diag-progress').style.width = '33%';    
+     } else if (step === 2) {    
+         document.getElementById('diag-step-3').classList.add('hidden');    
+         document.getElementById('diag-step-2').classList.remove('hidden');    
+         document.getElementById('diag-progress').style.width = '66%';    
+     }    
+ }    
+
+ function resetDiag() {    
+     document.getElementById('diag-result').classList.add('hidden');    
+     document.getElementById('diag-step-1').classList.remove('hidden');    
+     document.getElementById('diag-progress').style.width = '33%';    
+     document.getElementById('diag-progress').classList.add('bg-skyBrand-600');    
+     document.getElementById('diag-progress').classList.remove('bg-emerald-500');    
+     document.getElementById('diag-copy-lbl').innerText = "Copy Prompt";    
+     dRole = "";    
+     dChallenge = "";    
+     dPlatform = "";    
+ }    
+
+ function copyDiagPrompt() {    
+     const preElement = document.getElementById('diag-code-output');    
+     const range = document.createRange();    
+     range.selectNode(preElement);    
+     window.getSelection().removeAllRanges();    
+     window.getSelection().addRange(range);    
+     try {    
+         document.execCommand('copy');    
+         document.getElementById('diag-copy-lbl').innerText = "Copied!";    
+     } catch (err) {    
+         document.getElementById('diag-copy-lbl').innerText = "Failed";    
+     }    
+     window.getSelection().removeAllRanges();    
+ }    
+
+
+ // 5. AUTOMATION CALCULATIONS ENGINE    
+ function runCalculations() {    
+     const teamSize = parseInt(document.getElementById('slide-team-val').value);    
+     const hoursPerWeek = parseFloat(document.getElementById('slide-hours-val').value);    
+     const hourlyRate = parseFloat(document.getElementById('slide-rate-val').value);    
+
+     document.getElementById('lbl-slide-team').innerText = `${teamSize} Member` + (teamSize > 1 ? 's' : '');    
+     document.getElementById('lbl-slide-hours').innerText = `${hoursPerWeek} Hour` + (hoursPerWeek > 1 ? 's' : '');    
+     document.getElementById('lbl-slide-rate').innerText = `$${hourlyRate} / hr`;    
+
+     const yieldRatio = 0.65;    
+     const weeksPerYear = 52;    
+
+     const annualHoursSaved = Math.round(teamSize * hoursPerWeek * yieldRatio * weeksPerYear);    
+     const annualDollarValue = annualHoursSaved * hourlyRate;    
+
+     document.getElementById('output-val-hours').innerText = `${annualHoursSaved.toLocaleString()} hrs`;    
+     document.getElementById('output-val-dollars').innerText = `$${annualDollarValue.toLocaleString()}`;    
+ }    
+
+
+ // 6. QR CODE PREVIEW ENGINE    
+ function runQRPreview() {    
+     const template = document.getElementById('qr-select-temp').value;    
+     const targetUrl = document.getElementById('qr-input-url').value;    
+
+     const headerLbl = document.getElementById('qr-lbl-header');    
+     const urlLbl = document.getElementById('qr-lbl-url');    
+
+     urlLbl.innerText = targetUrl || 'https://scanista.com';    
+
+     if (template === 'star') {    
+         headerLbl.innerText = "Google Review Capture Card";    
+     } else if (template === 'card') {    
+         headerLbl.innerText = "VCard Contact Business Profile";    
+     } else if (template === 'dining') {    
+         headerLbl.innerText = "Dining Menu Table Card";    
+     }    
+ }    
+
+
+ // 7. INDUSTRIES MATRIX ARRAY    
+ const industriesDataset = [    
+     { id: 'engineers', label: 'Engineers', icon: 'file-text', bottleneck: 'Complex manual project setup logs, duplicate code formatting errors, scattered guidelines.', solution: 'Context templates detailing target architectural checklists and strict API documentation rules.', outcome: 'Saves ~14 hours weekly per team engineering lead.' },    
+     { id: 'consultants', label: 'Consultants', icon: 'briefcase', bottleneck: 'Drafting client proposals manually, duplicate research transcripts, scattered case references.', solution: 'Custom secure Vector knowledge bases matching prior work patterns and specific industry tone constraints.', outcome: 'Increases proposal turnaround efficiency by over 75%.' },    
+     { id: 'smallbiz', label: 'Small Businesses', icon: 'store', bottleneck: 'Messy operational manuals, duplicate FAQ customer support workflows, fragmented local visibility.', solution: 'Custom SOP builders, dynamic QR star rating systems, and local Google Business GEO setups.', outcome: 'Boosts organic review capture rates by up to 210%.' },    
+     { id: 'restaurants', label: 'Restaurants', icon: 'utensils', bottleneck: 'Outdated physical menus, delayed table feedback pipelines, scattered catering scheduling rules.', solution: 'Dynamic Scanista QR dining cards with table reservation routes and instant feedback hooks.', outcome: 'Saves printing overheads completely and increases ratings.' },    
+     { id: 'healthcare', label: 'Healthcare', icon: 'heart', bottleneck: 'Messy non-clinical checklists, disorganized staff SOPs manuals, fragmented document filing guides.', solution: 'Structured prompt personas to organize client intake records cleanly without private information leaks.', outcome: 'Brings diagnostic client onboarding delays down to zero.' },    
+     { id: 'construction', label: 'Construction', icon: 'hard-hat', bottleneck: 'Messy site inspection listings, scattered subcontractor guidelines, manual inventory logs.', solution: 'Document translation context templates and unified materials inventory prompts.', outcome: 'Eliminates back-office administrative translation bottlenecks.' },    
+     { id: 'nonprofits', label: 'Nonprofits', icon: 'heart-handshake', bottleneck: 'Repetitive grant proposals drafting, disorganized newsletter copy layouts, manual donor maps.', solution: 'Persona archives mapped with institutional histories to keep donor communications fully on-brand.', outcome: 'Increases marketing copy volume while reclaiming staff hours.' },    
+     { id: 'schools', label: 'Schools', icon: 'graduation-cap', bottleneck: 'Scattered curriculum maps, manual lesson formatting grids, unstructured grading templates.', solution: 'Target prompt architectures that structure standard lessons directly from syllabus outlines.', outcome: 'Allows educators to reclaim valuable hours spent on paperwork.' },    
+     { id: 'realestate', label: 'Real Estate', icon: 'home', bottleneck: 'Manually writing home descriptions, copy-pasting listings, duplicate scheduling checklists.', solution: 'Dynamic listing prompt engines combined with physical home QR informational cards.', outcome: 'Reclaims hours spent on real estate copywriting.' },    
+     { id: 'tourism', label: 'Tourism', icon: 'compass', bottleneck: 'Scattered itinerary references, manually drafting translations, unsorted maps logs.', solution: 'Bespoke translation modules and offline QR cards linking to local travel routes.', outcome: 'Provides visitors with high-quality instant local guidance.' },    
+     { id: 'itcos', label: 'IT Companies', icon: 'terminal', bottleneck: 'Disorganized ticket logs, messy platform checklists, duplicates of standard support codes.', solution: 'Internal prompt libraries to parse platform ticket arrays and auto-suggest troubleshooting setups.', outcome: 'Drastically lowers standard system diagnostic lead times.' },    
+     { id: 'profservices', label: 'Professional Services', icon: 'user-check', bottleneck: 'Disorganized onboarding questionnaires, manual client file indexing, scattered proposal text.', solution: 'Custom discovery matrices, custom prompt guides, and unified system persona templates.', outcome: 'Improves new client velocity metrics cleanly.' }    
+ ];    
+
+ function initIndustriesMatrix() {    
+     const wrapper = document.getElementById('ind-matrix-container');    
+     if (!wrapper) return;    
+     wrapper.innerHTML = '';    
+
+     industriesDataset.forEach(ind => {    
+         const btn = document.createElement('button');    
+         btn.className = 'ind-btn p-4 text-xs font-bold uppercase tracking-wider text-slate-700 bg-white hover:bg-skyBrand-50 border border-slate-200 rounded-2xl transition-all shadow-sm';    
+         btn.innerText = ind.label;    
+         btn.onclick = () => selectIndustryItem(btn, ind);    
+         wrapper.appendChild(btn);    
+     });    
+
+     const firstButton = wrapper.querySelector('button');    
+     if (firstButton) {    
+         selectIndustryItem(firstButton, industriesDataset[0]);    
+     }    
+ }    
+
+ function selectIndustryItem(activeBtn, ind) {    
+     document.querySelectorAll('.ind-btn').forEach(btn => {    
+         btn.className = 'ind-btn p-4 text-xs font-bold uppercase tracking-wider text-slate-700 bg-white hover:bg-skyBrand-50 border border-slate-200 rounded-2xl transition-all shadow-sm';    
+     });    
+     activeBtn.className = 'ind-btn p-4 text-xs font-bold uppercase tracking-wider text-white bg-skyBrand-600 border border-skyBrand-500 rounded-2xl transition-all shadow-md';    
+
+     document.getElementById('sec-title-target').innerText = ind.label;    
+     document.getElementById('sec-bottleneck-target').innerText = ind.bottleneck;    
+     document.getElementById('sec-solution-target').innerText = ind.solution;    
+     document.getElementById('sec-outcome-target').innerText = ind.outcome;    
+     document.getElementById('sec-icon-target').innerHTML = `<i data-lucide="${ind.icon}"></i>`;    
+     lucide.createIcons();    
+ }    
+
+
+ // 8. RESOURCES MATRIX LIST    
+ const resourcesDataset = [    
+     { title: "AI Core Alignment Manual", category: "guides", desc: "Evaluating how to cleanly segment your unstructured local system files ahead of prompt configurations.", time: "12 min read" },    
+     { title: "Structured SOP Development Prompt", category: "prompts", desc: "A robust frame that parses voice-notes or raw logs and structures them into detailed manuals.", time: "Copy Prompt" },    
+     { title: "Dynamic QR Code Review Checklist", category: "tutorials", desc: "A step-by-step configuration guide to route customers straight to star feedback pages.", time: "6 Steps" },    
+     { title: "Claude vs ChatGPT: Private Vector Rules", category: "guides", desc: "Understanding context windows to ensure your proprietary business data remains fully secure.", time: "15 min read" },    
+     { title: "Proposal Generator Persona Instruction", category: "prompts", desc: "A comprehensive persona template engineered to produce targeted, high-fidelity business proposals.", time: "Copy Code" },    
+     { title: "Local business maps GEO Alignment Guide", category: "tutorials", desc: "Practical techniques to align your online directory copy for artificial answer engines (AEO).", time: "10 min read" }    
+ ];    
+
+ function initResourceGuides() {    
+     runResourceFilter('all');    
+ }    
+
+ function runResourceFilter(category) {    
+     const grid = document.getElementById('resources-cards-matrix');    
+     if (!grid) return;    
+     grid.innerHTML = '';    
+
+     document.querySelectorAll('.btn-filter-res').forEach(btn => {    
+         const btnText = btn.innerText.toLowerCase();    
+         const matched = (category === 'all' && btnText.includes('all')) ||    
+                         (category === 'guides' && btnText.includes('guides')) ||    
+                         (category === 'prompts' && btnText.includes('prompt')) ||    
+                         (category === 'tutorials' && btnText.includes('tutorials'));    
+
+         if (matched) {    
+             btn.className = 'btn-filter-res px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-slateBrand-900 text-white transition-all shadow-sm';    
+         } else {    
+             btn.className = 'btn-filter-res px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-white text-slate-500 border border-slate-200 transition-all';    
+         }    
+     });    
+
+     const filteredItems = category === 'all' ? resourcesDataset : resourcesDataset.filter(item => item.category === category);    
+
+     filteredItems.forEach(item => {    
+         const card = document.createElement('div');    
+         card.className = 'p-6 bg-white border border-slate-200/60 rounded-3xl shadow-sm flex flex-col justify-between hover:shadow-premium-hover hover:-translate-y-0.5 transition-all duration-300';    
+         card.innerHTML = `    
+             <div class="space-y-2">    
+                 <span class="text-[10px] font-extrabold uppercase tracking-widest text-skyBrand-600 block">${item.category}</span>    
+                 <h4 class="text-base font-bold text-slateBrand-950 leading-snug">${item.title}</h4>    
+                 <p class="text-xs text-slate-500 leading-relaxed">${item.desc}</p>    
+             </div>    
+             <div class="pt-4 mt-4 border-t border-slate-100 flex justify-between items-center text-xs text-slate-400 font-semibold">    
+                 <span>${item.time}</span>    
+                 <a href="#contact" class="text-skyBrand-600 hover:text-skyBrand-700 flex items-center gap-1">Access <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i></a>    
+             </div>    
+         `;    
+         grid.appendChild(card);    
+     });    
+     lucide.createIcons();    
+ }    
+
+
+ // 9. SCHEDULER MATRIX WIDGET    
+ function selectBookingDate(btn) {    
+     document.querySelectorAll('.sched-btn').forEach(item => {    
+         item.className = 'sched-btn p-2 rounded-lg bg-white/10 text-center text-xs font-bold hover:bg-white/20 transition-all text-slate-300';    
+     });    
+     btn.className = 'sched-btn p-2 rounded-lg bg-skyBrand-500 text-center text-xs font-bold hover:bg-skyBrand-600 transition-all text-white shadow-sm';    
+ }    
+
+ function submitBooking() {    
+     window.location.hash = '#contact';    
+     setTimeout(() => {    
+         const form = document.getElementById('contact-panel-form');    
+         form.scrollIntoView({ behavior: 'smooth' });    
+     }, 350);    
+ }    
+
+ function handleContactSubmission(event) {    
+     event.preventDefault();    
+     document.getElementById('contact-panel-form').classList.add('hidden');    
+     document.getElementById('contact-panel-success').classList.remove('hidden');    
+ }    
+
+
+ // 10. ACADEMY CLASSROOM LOGIC    
+ function answerAcadQuiz(isChaos) {    
+     const card = document.getElementById('quiz-result-msg');    
+     card.classList.remove('hidden');    
+     if (isChaos) {    
+         card.innerHTML = `<strong>Context Score: 12% (Requires Blueprinting)</strong><br><p class="mt-1 font-normal text-[11px] leading-relaxed">Scattered PDFs or Docs are the primary driver of robotic, unaligned outputs inside system prompts. Building unified markdown vector frameworks will secure clean inputs immediately.</p>`;    
+     } else {    
+         card.innerHTML = `<strong>Context Score: 85% (Excellent!)</strong><br><p class="mt-1 font-normal text-[11px] leading-relaxed">Your data structures are clean and modular. Your primary opportunity is setting active system prompt Persona boundaries inside corporate channels.</p>`;    
+     }    
+ }    
+
+
+ // 11. WORKSPACE PORTAL SIMULATION INTERFACE    
+ function runPortalSandbox() {    
+     const pRole = document.getElementById('portal-role-select').value;    
+     const pTone = document.getElementById('portal-tone-select').value;    
+
+     document.getElementById('portal-sandbox-output').innerText = `# PORTAL BLUEPRINT FRAMEWORK
+
+
+
+You are the active context agent executing as a [${pRole}].
+Unify results strictly under [${pTone}] rules.
+
+PARAMETERS
+
+Output structure must maintain absolute precision, skipping generic conversational intros.
+
+Index parameters using raw local Markdown lists.
+
+Avoid robotic fluff, prioritizing direct active verbs.`;
+document.getElementById('portal-copy-lbl').innerText = "Copy Prompt";
+}
+
+function copyPortalSandboxText() {    
+      const preElement = document.getElementById('portal-sandbox-output');    
+      const range = document.createRange();    
+      range.selectNode(preElement);    
+      window.getSelection().removeAllRanges();    
+      window.getSelection().addRange(range);    
+      try {    
+          document.execCommand('copy');    
+          document.getElementById('portal-copy-lbl').innerText = "Copied!";    
+      } catch (err) {    
+          document.getElementById('portal-copy-lbl').innerText = "Failed";    
+      }    
+      window.getSelection().removeAllRanges();    
+  }    
+
+  // Mock Uploader mechanics    
+  function openMockUploader() {    
+      document.getElementById('uploader-modal').classList.remove('hidden');    
+  }    
+
+  // Close mock uploader    
+  function closeMockUploader() {    
+      document.getElementById('uploader-modal').classList.add('hidden');    
+  }    
+
+  function submitMockFile() {    
+      const filename = document.getElementById('mock-file-name').value || "NewDocument.txt";    
+      const format = document.getElementById('mock-file-format').value;    
+
+      // Append to mock table list    
+      const tbody = document.getElementById('portal-files-body');    
+      const tr = document.createElement('tr');    
+      tr.innerHTML = `    
+          <td class="py-3 flex items-center gap-2">    
+              <i data-lucide="file-text" class="w-4 h-4 text-skyBrand-500"></i> ${filename}    
+          </td>    
+          <td class="py-3">${format}</td>    
+          <td class="py-3"><span class="px-2 py-0.5 bg-emerald-50 text-emerald-700 rounded-full text-[10px] font-bold">100% Vectorized</span></td>    
+          <td class="py-3 text-right"><button onclick="removePortalFile(this)" class="text-red-500 hover:underline">Remove</button></td>    
+      `;    
+      tbody.appendChild(tr);    
+      lucide.createIcons();    
+      closeMockUploader();    
+  }    
+
+  function removePortalFile(btn) {    
+      const tr = btn.closest('tr');    
+      if (tr) tr.remove();    
+  }
+
+  </script>    
+</body>    
+</html>
